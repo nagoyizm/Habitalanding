@@ -88,7 +88,14 @@ export function Pricing() {
   );
 }
 
-function PlanCard({ plan }: { plan: any }) {
+interface PlanItem {
+  name: string;
+  description: string;
+  features: string[];
+  highlighted?: boolean;
+}
+
+function PlanCard({ plan }: { plan: PlanItem }) {
   return (
     <div 
       className={`relative flex flex-col rounded-3xl h-full transition-transform duration-300 hover:shadow-lg p-6 ${
@@ -126,7 +133,7 @@ function PlanCard({ plan }: { plan: any }) {
   );
 }
 
-function WebPlanCard({ plan }: { plan: any }) {
+function WebPlanCard({ plan }: { plan: PlanItem }) {
   return (
     <div className="relative flex flex-col md:flex-row items-center justify-between p-4 md:p-6 rounded-3xl bg-white border border-stone-200 transition-transform duration-300 hover:shadow-lg gap-4 md:gap-8">
       

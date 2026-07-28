@@ -105,7 +105,7 @@ export function WorkflowAnimation() {
   // Control estricto de la posición del cursor
   const getCursorStyle = () => {
     const base = "absolute z-[60] text-stone-800 transition-all ease-in-out pointer-events-none drop-shadow-2xl";
-    let style: React.CSSProperties = {
+    const style: React.CSSProperties = {
       transitionDuration: '1000ms',
       transform: `translate(15px, 15px) ${isClicking ? 'scale(0.8)' : 'scale(1)'}`,
     };

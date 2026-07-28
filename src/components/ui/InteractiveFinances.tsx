@@ -6,17 +6,17 @@ export function InteractiveFinances() {
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
-    let start = performance.now();
+    const start = performance.now();
     const DURATION = 16000; // 16 seconds loop
 
     const animate = (time: number) => {
-      let elapsed = (time - start) % DURATION;
-      let p = (elapsed / DURATION) * 100;
+      const elapsed = (time - start) % DURATION;
+      const p = (elapsed / DURATION) * 100;
       setProgress(p);
       requestAnimationFrame(animate);
     };
     
-    let frameId = requestAnimationFrame(animate);
+    const frameId = requestAnimationFrame(animate);
     return () => cancelAnimationFrame(frameId);
   }, []);
 

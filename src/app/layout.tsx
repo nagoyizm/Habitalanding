@@ -8,8 +8,49 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Agendio| Gestión Integral",
-  description: "Centraliza y maneja tu recinto facilmente",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://agendio.cl"),
+  title: "Agendio | Gestión Integral para Recintos Deportivos y Complejos",
+  description:
+    "Centraliza y gestiona las reservas, horarios, clientes y pagos de tu recinto deportivo en una sola plataforma intuitiva y automatizada.",
+  keywords: [
+    "gestión de recintos",
+    "reservas deportivas",
+    "agendio",
+    "software para canchas",
+    "administración de complejos",
+  ],
+  authors: [{ name: "Agendio" }],
+  creator: "Agendio",
+  publisher: "Agendio",
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Agendio | Gestión Integral para Recintos Deportivos y Complejos",
+    description:
+      "Centraliza y gestiona las reservas, horarios, clientes y pagos de tu recinto deportivo en una sola plataforma intuitiva y automatizada.",
+    url: "https://agendio.cl",
+    siteName: "Agendio",
+    locale: "es_CL",
+    type: "website",
+    images: [
+      {
+        url: "/images/ui_dashboard_es.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Agendio - Plataforma de gestión integral para recintos deportivos",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Agendio | Gestión Integral para Recintos Deportivos",
+    description:
+      "Centraliza y gestiona las reservas, horarios, clientes y pagos de tu recinto deportivo en una sola plataforma intuitiva.",
+    images: ["/images/ui_dashboard_es.png"],
+  },
 };
 
 export default function RootLayout({
