@@ -40,7 +40,25 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+
+  async redirects() {
+    return [
+      // Redirige agendio.cl/reservar/[slug] → app.agendio.cl/reservar/[slug]
+      {
+        source: "/reservar/:slug",
+        destination: "https://app.agendio.cl/reservar/:slug",
+        permanent: true, // HTTP 308 — redireccion permanente SEO-friendly
+      },
+      // Redirige agendio.cl/reservar (sin slug) al planner
+      {
+        source: "/reservar",
+        destination: "https://app.agendio.cl/reservar",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
+
 
