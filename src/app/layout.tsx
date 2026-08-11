@@ -9,15 +9,15 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://agendio.cl"),
-  title: "Agendio | Gestión Integral para Recintos Deportivos y Complejos",
+  title: "Agendio | Gestión Integral para Alojamientos Turísticos",
   description:
-    "Centraliza y gestiona las reservas, horarios, clientes y pagos de tu recinto deportivo en una sola plataforma intuitiva y automatizada.",
+    "Centraliza y gestiona las reservas, horarios, huéspedes y pagos de tu cabaña, hostal u hospedaje en una sola plataforma intuitiva y automatizada.",
   keywords: [
-    "gestión de recintos",
-    "reservas deportivas",
+    "gestión de alojamientos",
+    "reservas de cabañas",
     "agendio",
-    "software para canchas",
-    "administración de complejos",
+    "software para hostales",
+    "administración de hospedajes",
   ],
   authors: [{ name: "Agendio" }],
   creator: "Agendio",
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Agendio | Gestión Integral para Recintos Deportivos y Complejos",
+    title: "Agendio | Gestión Integral para Alojamientos Turísticos",
     description:
-      "Centraliza y gestiona las reservas, horarios, clientes y pagos de tu recinto deportivo en una sola plataforma intuitiva y automatizada.",
+      "Centraliza y gestiona las reservas, horarios, huéspedes y pagos de tu cabaña, hostal u hospedaje en una sola plataforma intuitiva y automatizada.",
     url: "https://agendio.cl",
     siteName: "Agendio",
     locale: "es_CL",
@@ -40,15 +40,15 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Agendio - Plataforma de gestión integral para recintos deportivos",
+        alt: "Agendio - Plataforma de gestión integral para alojamientos turísticos",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agendio | Gestión Integral para Recintos Deportivos",
+    title: "Agendio | Gestión Integral para Alojamientos Turísticos",
     description:
-      "Centraliza y gestiona las reservas, horarios, clientes y pagos de tu recinto deportivo en una sola plataforma intuitiva.",
+      "Centraliza y gestiona las reservas, horarios, huéspedes y pagos de tu cabaña, hostal u hospedaje en una sola plataforma intuitiva.",
     images: ["/images/ui_dashboard_es.png"],
   },
 };

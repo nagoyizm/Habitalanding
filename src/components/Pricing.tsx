@@ -5,7 +5,7 @@ export function Pricing() {
   const plans = [
     {
       name: "Básico",
-      description: "Ideal para recintos que recién comienzan.",
+      description: "Ideal para alojamientos que recién comienzan.",
       features: [
         "Calendario",
         "Base de datos de clientes",
@@ -17,7 +17,7 @@ export function Pricing() {
     },
     {
       name: "Pro",
-      description: "Para recintos que necesitan control total.",
+      description: "Para alojamientos que necesitan control total.",
       features: [
         "Todo lo del plan Básico",
         "Reportes avanzados",
@@ -59,7 +59,7 @@ export function Pricing() {
             Planes diseñados para tu crecimiento
           </h2>
           <p className="text-base md:text-lg text-stone-600">
-            Comienza gratis o elige el plan que mejor se adapte al tamaño de tu recinto. Sin contratos engañosos.
+            Comienza gratis o elige el plan que mejor se adapte al tamaño de tu alojamiento. Sin contratos engañosos.
           </p>
         </AnimatedSection>
 

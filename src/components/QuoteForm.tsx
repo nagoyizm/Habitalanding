@@ -52,7 +52,7 @@ export function QuoteForm() {
               Solicita una cotización
             </h2>
             <p className="text-stone-600 text-sm md:text-base">
-              Cuéntanos sobre tu recinto y te enviaremos una propuesta a medida.
+              Cuéntanos sobre tu alojamiento y te enviaremos una propuesta a medida.
             </p>
           </div>
 
@@ -91,7 +91,7 @@ export function QuoteForm() {
 
               <div>
                 <label htmlFor="facility" className="block text-sm font-semibold text-stone-700 mb-1.5">
-                  Nombre del recinto
+                  Nombre del alojamiento
                 </label>
                 <input
                   type="text"

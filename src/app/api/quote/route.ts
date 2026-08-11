@@ -1,8 +1,19 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-// Inicializar cliente de Resend (la API key debe estar en .env o .env.local como RESEND_API_KEY)
 const resend = new Resend(process.env.RESEND_API_KEY || 're_dummy');
+
+// Escapa caracteres HTML para evitar inyección en el cuerpo del email
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(request: Request) {
   try {
@@ -13,20 +24,29 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Faltan campos requeridos' }, { status: 400 });
     }
 
+    if (typeof email !== 'string' || !EMAIL_REGEX.test(email)) {
+      return NextResponse.json({ error: 'Correo electrónico inválido' }, { status: 400 });
+    }
+
+    // Sanitizar antes de insertar en el HTML del email
+    const safeName = escapeHtml(String(name));
+    const safeFacility = escapeHtml(String(facility));
+    const safeMessage = escapeHtml(String(message)).replace(/\n/g, '<br/>');
+
     // Enviar el correo electrónico
     const { data, error } = await resend.emails.send({
       from: 'Agendio <contacto@agendio.cl>',
       to: 'contacto@agendio.cl',
-      replyTo: email,
-      subject: `Nueva Cotización: ${facility}`,
+      replyTo: String(email),
+      subject: `Nueva Cotización: ${safeFacility}`,
       html: `
         <h2>Nueva solicitud de cotización recibida</h2>
-        <p><strong>Nombre:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Recinto:</strong> ${facility}</p>
+        <p><strong>Nombre:</strong> ${safeName}</p>
+        <p><strong>Email:</strong> ${escapeHtml(String(email))}</p>
+        <p><strong>Alojamiento:</strong> ${safeFacility}</p>
         <br/>
         <h3>Mensaje:</h3>
-        <p>${message.replace(/\n/g, '<br/>')}</p>
+        <p>${safeMessage}</p>
   `,
 });
 

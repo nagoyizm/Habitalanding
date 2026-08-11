@@ -38,7 +38,7 @@ export function Hero() {
             </p>
 
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-6 leading-[1.1] drop-shadow-xl animate-hero-fg" style={{ animationDelay: '0.1s' }}>
-              Centraliza y maneja tu recinto <span className="text-primary-400">fácilmente</span>
+              Centraliza y maneja tu alojamiento <span className="text-primary-400">fácilmente</span>
             </h1>
 
             <p className="text-lg md:text-xl text-stone-300 mb-10 leading-relaxed font-medium drop-shadow-md animate-hero-fg" style={{ animationDelay: '0.2s' }}>
@@ -87,10 +87,12 @@ export function Hero() {
 
               {/* Ultra-Sharp UI Image (Animated Auto-Scroll) */}
               <div className="relative aspect-[16/10] w-full bg-stone-50 overflow-hidden @container group/window">
-                <img
+                <Image
                   src="/images/ui_dashboard_es.png"
                   alt="Interfaz de agendio"
-                  className="w-full h-full object-cover animate-object-scroll"
+                  fill
+                  className="object-cover animate-object-scroll"
+                  sizes="(max-width: 768px) 100vw, 50vw"
                 />
 
                 {/* Fake Scrollbar Track */}

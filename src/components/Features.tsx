@@ -17,13 +17,13 @@ export function Features() {
     },
     {
       title: "Reportes y Analíticas",
-      description: "Toma decisiones basadas en datos. Accede a métricas clave sobre ocupación, ingresos y rendimiento general de tu recinto en tiempo real.",
+      description: "Toma decisiones basadas en datos. Accede a métricas clave sobre ocupación, ingresos y rendimiento general de tu alojamiento en tiempo real.",
       icon: <BarChart3 className="w-6 h-6 text-primary-300" />,
       imageAlt: "Panel de analíticas"
     },
     {
       title: "Gestión de Roles",
-      description: "Crea distintos tipos de usuarios para tu recinto y asigna permisos según sus funciones. Administra administradores, recepcionistas y personal operativo con acceso a las herramientas que realmente necesitan.",
+      description: "Crea distintos tipos de usuarios para tu alojamiento y asigna permisos según sus funciones. Administra administradores, recepcionistas y personal operativo con acceso a las herramientas que realmente necesitan.",
       icon: <Sparkles className="w-6 h-6 text-primary-300" />,
       imageAlt: "Gestión de roles y usuarios"
     },  
@@ -34,10 +34,10 @@ export function Features() {
       imageAlt: "Automatización de mensajes"
     },
     {
-      title: "Multirecinto y Conexiones",
-      description: "Sincroniza tus calendarios con Booking, Airbnb y otras plataformas. Gestiona múltiples propiedades desde una única cuenta maestra.",
+      title: "Multipropiedad y Conexiones",
+      description: "Sincroniza tus calendarios con Booking, Airbnb y otras plataformas. Gestiona múltiples alojamientos desde una única cuenta maestra.",
       icon: <Building className="w-6 h-6 text-primary-300" />,
-      imageAlt: "Múltiples recintos y canales"
+      imageAlt: "Múltiples alojamientos y canales"
     }
   ];
 

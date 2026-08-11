@@ -36,7 +36,7 @@ export function InteractiveRooms() {
     if (showVideo && videoRef.current) {
       if (videoRef.current.paused) {
         videoRef.current.currentTime = 0;
-        videoRef.current.play().catch(e => console.log('Autoplay blocked:', e));
+        videoRef.current.play().catch(e => console.error('Autoplay blocked:', e));
       }
     } else if (!showVideo && videoRef.current) {
       if (!videoRef.current.paused) {

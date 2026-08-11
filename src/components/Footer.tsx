@@ -9,7 +9,7 @@ export function Footer() {
           <div className="col-span-1 md:col-span-2">
             <Link href="/" className="flex items-center gap-2.5 mb-6 hover:opacity-90 transition-opacity w-fit">
               <div className="flex items-center justify-center w-9 h-9 rounded-full overflow-hidden shrink-0">
-                <Image src="/logo-habita-round.png" alt="Habita Logo" width={36} height={36} />
+                <Image src="/logo-habita-round.png" alt="Agendio Logo" width={36} height={36} />
               </div>
               <span style={{ fontFamily: '"mooxy", sans-serif', fontSize: '24px', fontWeight: 800, color: '#252A26', letterSpacing: '0.15em', marginTop: '2px' }}>
                 agendio
@@ -65,7 +65,7 @@ export function Footer() {
         
         <div className="border-t border-stone-200 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-stone-500">
-            © {new Date().getFullYear()} Habita. Todos los derechos reservados.
+            © {new Date().getFullYear()} Agendio. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-6 text-sm text-stone-500">
             <Link href="#" className="hover:text-primary-600 transition-colors">
