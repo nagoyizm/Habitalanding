@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import habitaLogo from "../../public/logo_vec.svg";
 
 interface LogoProps {
   dark?: boolean;
@@ -9,26 +11,15 @@ export function Logo({ dark = false }: LogoProps) {
     <Link
       href="/"
       className="flex items-center gap-2.5 hover:opacity-90 transition-opacity w-fit"
-      aria-label="Agendio — inicio"
+      aria-label="Habita — inicio"
     >
-      <span
-        className="relative flex items-center justify-center w-10 h-10 rounded-full bg-primary-800 ring-1 ring-primary-600/60 shadow-sm shrink-0"
-        aria-hidden="true"
-      >
-        <span
-          style={{
-            fontFamily: '"mooxy", sans-serif',
-            fontSize: "21px",
-            fontWeight: 800,
-            color: "#E5A63F",
-            lineHeight: 1,
-            transform: "translateY(1px)",
-          }}
-        >
-          a
-        </span>
-        <span className="absolute -right-0.5 top-1 w-1.5 h-1.5 rounded-full bg-accent-500" />
-      </span>
+      <Image
+        src={habitaLogo}
+        alt="Habita"
+        width={40}
+        height={40}
+        className="shrink-0"
+      />
         <span
           style={{
             fontFamily: '"mooxy", sans-serif',

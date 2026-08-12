@@ -9,6 +9,17 @@ import { ScaledAnimation } from "./ui/ScaledAnimation";
 export function Showcase() {
   const sections = [
     {
+      label: "Reservas online",
+      title: "Reservas Online 24/7",
+      description: "Cada recinto tiene su propia página pública con las tarifas, fotos y disponibilidad en vivo de sus alojamientos. Tus clientes cotizan y reservan solos, sin llamadas ni mensajes pendientes: tú no pierdes reservas aunque estés durmiendo, ocupado o fuera atendiendo a otros huéspedes. La reserva llega directo a tu panel y se confirma automáticamente.",
+      component: <ScaledAnimation><InteractivePublicBooking /></ScaledAnimation>,
+      reversed: true,
+      benefits: [
+        "Página pública propia para tu recinto",
+        "Disponibilidad en vivo y cotización automática"
+      ]
+    },
+    {
       label: "Calendario",
       title: "Calendario Visual e Intuitivo",
       description: "Despídete de las hojas de cálculo confusas y el caos de las reservas dobles. Nuestro Calendario te permite visualizar y gestionar toda la disponibilidad de tus habitaciones con un simple vistazo. Arrastra, suelta y organiza con total libertad en una interfaz diseñada para ser rápida y sin fricción.",
@@ -42,17 +53,6 @@ export function Showcase() {
         "Actualización de estados en tiempo real",
         "Notificaciones instantáneas para tu equipo de aseo"
       ]
-    },
-    {
-      label: "Reservas online",
-      title: "Reservas Online 24/7",
-      description: "Cada recinto tiene su propia página pública con las tarifas, fotos y disponibilidad en vivo de sus alojamientos. Tus clientes cotizan y reservan solos, sin llamadas ni mensajes pendientes: tú no pierdes reservas aunque estés durmiendo, ocupado o fuera atendiendo a otros huéspedes. La reserva llega directo a tu panel y se confirma automáticamente.",
-      component: <ScaledAnimation><InteractivePublicBooking /></ScaledAnimation>,
-      reversed: true,
-      benefits: [
-        "Página pública propia para tu recinto",
-        "Disponibilidad en vivo y cotización automática"
-      ]
     }
   ];
 
@@ -64,7 +64,7 @@ export function Showcase() {
           <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.3em] text-accent-600 mb-4">
             El producto en acción
           </p>
-          <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary-950 leading-[1.12] text-balance">
+          <h2 className="font-heading text-4xl md:text-6xl font-bold text-primary-950 leading-[1.12] text-balance">
             Cada pieza de tu operación, en su lugar.
           </h2>
         </AnimatedSection>
