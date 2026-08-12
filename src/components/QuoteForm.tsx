@@ -44,11 +44,11 @@ export function QuoteForm() {
   };
 
   return (
-    <section className="py-12 md:py-20 bg-stone-50">
-      <div className="container mx-auto px-4 md:px-6">
-        <AnimatedSection className="max-w-xl mx-auto bg-white rounded-3xl shadow-xl shadow-stone-200/50 p-8 md:p-10 border border-stone-100">
+    <section id="cotizar" className="py-12 md:py-20 bg-[#F5EFE4]">
+      <div className="container mx-auto px-4 md:px-6 max-w-[1200px]">
+        <AnimatedSection className="max-w-xl mx-auto bg-white rounded-xs shadow-xl shadow-stone-200/50 p-8 md:p-10 border border-primary-100">
           <div className="text-center mb-8">
-            <h2 className="font-heading text-2xl md:text-3xl font-bold text-stone-900 mb-2">
+            <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary-950 mb-2">
               Solicita una cotización
             </h2>
             <p className="text-stone-600 text-sm md:text-base">
@@ -57,7 +57,7 @@ export function QuoteForm() {
           </div>
 
           {isSuccess ? (
-            <div className="bg-emerald-50 text-emerald-800 p-6 rounded-2xl text-center border border-emerald-100">
+            <div className="bg-primary-50 text-primary-800 p-6 rounded-xs text-center border border-primary-100">
               <p className="font-bold mb-1">¡Solicitud enviada con éxito!</p>
               <p className="text-sm">Nos pondremos en contacto contigo pronto.</p>
             </div>
@@ -71,7 +71,7 @@ export function QuoteForm() {
                   type="text"
                   id="name"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 transition-colors"
+                  className="w-full px-4 py-3 rounded-xs border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-600/20 focus:border-primary-600 transition-colors"
                   placeholder="Ej. Juan Pérez"
                 />
               </div>
@@ -84,7 +84,7 @@ export function QuoteForm() {
                   type="email"
                   id="email"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 transition-colors"
+                  className="w-full px-4 py-3 rounded-xs border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-600/20 focus:border-primary-600 transition-colors"
                   placeholder="ejemplo@correo.com"
                 />
               </div>
@@ -97,7 +97,7 @@ export function QuoteForm() {
                   type="text"
                   id="facility"
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 transition-colors"
+                  className="w-full px-4 py-3 rounded-xs border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-600/20 focus:border-primary-600 transition-colors"
                   placeholder="Ej. Hostal El Olmo"
                 />
               </div>
@@ -110,7 +110,7 @@ export function QuoteForm() {
                   id="message"
                   required
                   rows={4}
-                  className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 transition-colors resize-none"
+                  className="w-full px-4 py-3 rounded-xs border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-600/20 focus:border-primary-600 transition-colors resize-none"
                   placeholder="Cuéntanos más sobre lo que necesitas..."
                 />
               </div>
@@ -118,7 +118,7 @@ export function QuoteForm() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-primary-600 hover:bg-primary-700 text-white font-bold py-3.5 px-6 rounded-xl transition-all active:scale-95 flex items-center justify-center gap-2 disabled:opacity-70 disabled:active:scale-100"
+                className="w-full bg-primary-800 hover:bg-primary-900 text-white font-bold py-3.5 px-6 rounded-xs transition-all active:scale-[0.98] flex items-center justify-center gap-2 disabled:opacity-70 disabled:active:scale-100"
               >
                 {isSubmitting ? (
                   <span className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />

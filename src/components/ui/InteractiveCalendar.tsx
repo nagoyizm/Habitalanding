@@ -58,7 +58,7 @@ export function InteractiveCalendar() {
           98%, 100% { opacity: 0; transform: translateY(-10px) scale(0.95); }
         }
       `}</style>
-      <div className="relative w-full h-full rounded-3xl overflow-hidden flex flex-col font-sans text-sm" style={{ backgroundColor: '#faf6ee' }}>
+      <div className="relative w-full h-full rounded-xs overflow-hidden flex flex-col font-sans text-sm" style={{ backgroundColor: '#faf6ee' }}>
         
         {/* Main Container - The Camera Layer */}
         <div className="absolute -top-[12.5%] -bottom-[12.5%] -left-[12.5%] -right-[12.5%]" style={{ animation: 'saas-camera-anim 16s ease-in-out infinite' }}>
@@ -67,25 +67,25 @@ export function InteractiveCalendar() {
           <div className="absolute top-0 left-0 right-0 h-12 border-b flex items-center justify-between px-4 z-10 shadow-sm" style={{ backgroundColor: '#faf6ee', borderColor: '#dfd6c2' }}>
             
             <div className="flex items-center gap-4">
-              <div className="font-heading font-bold" style={{ color: '#2e251a' }}>Calendario</div>
+              <div className="font-sans font-bold" style={{ color: '#2e251a' }}>Calendario</div>
               
-              <div className="flex p-1 rounded-md" style={{ backgroundColor: '#e6dec9' }}>
-                 <div className="px-3 py-0.5 text-[10px] font-bold rounded" style={{ backgroundColor: '#dfa35c', color: '#fff' }}>Mes</div>
+              <div className="flex p-1 rounded-xs" style={{ backgroundColor: '#e6dec9' }}>
+                 <div className="px-3 py-0.5 text-[10px] font-bold rounded-xs" style={{ backgroundColor: '#dfa35c', color: '#fff' }}>Mes</div>
                  <div className="px-3 py-0.5 text-[10px] font-bold" style={{ color: '#5e4e3b' }}>Semana</div>
               </div>
 
               <div className="flex gap-1">
-                <div className="w-6 h-6 rounded flex items-center justify-center font-bold text-xs" style={{ backgroundColor: '#e6dec9', color: '#5e4e3b' }}>«</div>
-                <div className="w-12 h-6 rounded flex items-center justify-center text-[10px] font-bold" style={{ backgroundColor: '#e6dec9', color: '#5e4e3b' }}>Hoy</div>
-                <div className="w-6 h-6 rounded flex items-center justify-center font-bold text-xs" style={{ backgroundColor: '#e6dec9', color: '#5e4e3b' }}>»</div>
+                <div className="w-6 h-6 rounded-xs flex items-center justify-center font-bold text-xs" style={{ backgroundColor: '#e6dec9', color: '#5e4e3b' }}>«</div>
+                <div className="w-12 h-6 rounded-xs flex items-center justify-center text-[10px] font-bold" style={{ backgroundColor: '#e6dec9', color: '#5e4e3b' }}>Hoy</div>
+                <div className="w-6 h-6 rounded-xs flex items-center justify-center font-bold text-xs" style={{ backgroundColor: '#e6dec9', color: '#5e4e3b' }}>»</div>
               </div>
             </div>
 
             <div className="flex gap-2">
-               <div className="w-8 h-7 rounded-md flex items-center justify-center" style={{ backgroundColor: '#e6dec9' }}>
+               <div className="w-8 h-7 rounded-xs flex items-center justify-center" style={{ backgroundColor: '#e6dec9' }}>
                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#5e4e3b" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
                </div>
-               <div className="px-3 h-7 rounded-md flex items-center justify-center text-[11px] font-bold" style={{ backgroundColor: '#4b6f50', color: '#fff' }}>
+               <div className="px-3 h-7 rounded-xs flex items-center justify-center text-[11px] font-bold" style={{ backgroundColor: '#4b6f50', color: '#fff' }}>
                  + Nueva Reserva
                </div>
             </div>
@@ -127,10 +127,10 @@ export function InteractiveCalendar() {
                     {/* Cabaña 1 */}
                     {rowIdx === 0 && (
                       <>
-                        <div className="absolute left-[0%] top-1 bottom-1 w-[calc(25%-4px)] ml-[2px] rounded shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(245, 158, 11, 0.70)', borderColor: '#d97706' }}>
+                        <div className="absolute left-[0%] top-1 bottom-1 w-[calc(25%-4px)] ml-[2px] rounded-xs shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(245, 158, 11, 0.70)', borderColor: '#d97706' }}>
                           <span className="text-[9px] font-medium truncate" style={{ color: '#2e251a' }}>Huésped 1 (In)</span>
                         </div>
-                        <div className="absolute left-[50%] top-1 bottom-1 w-[calc(37.5%-4px)] ml-[2px] rounded shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(16, 185, 129, 0.70)', borderColor: '#059669' }}>
+                        <div className="absolute left-[50%] top-1 bottom-1 w-[calc(37.5%-4px)] ml-[2px] rounded-xs shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(16, 185, 129, 0.70)', borderColor: '#059669' }}>
                           <span className="text-[9px] font-medium truncate" style={{ color: '#2e251a' }}>Huésped 2 (Conf)</span>
                         </div>
                       </>
@@ -140,7 +140,7 @@ export function InteractiveCalendar() {
                     {rowIdx === 1 && (
                       <>
                         <div 
-                          className="absolute left-[12.5%] ml-[2px] top-1 bottom-1 rounded shadow-sm border flex items-center px-2 overflow-hidden opacity-0"
+                          className="absolute left-[12.5%] ml-[2px] top-1 bottom-1 rounded-xs shadow-sm border flex items-center px-2 overflow-hidden opacity-0"
                           style={{ backgroundColor: 'rgba(59, 130, 246, 0.70)', borderColor: '#2563eb', animation: 'saas-block-anim 16s ease-in-out infinite', willChange: 'width, opacity' }}
                         >
                           <div className="w-full flex justify-between items-center">
@@ -172,21 +172,21 @@ export function InteractiveCalendar() {
 
                     {/* Cabaña 3 */}
                     {rowIdx === 2 && (
-                      <div className="absolute left-[25%] top-1 bottom-1 w-[calc(25%-4px)] ml-[2px] rounded shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(31, 41, 55, 0.70)', borderColor: '#1f2937' }}>
+                      <div className="absolute left-[25%] top-1 bottom-1 w-[calc(25%-4px)] ml-[2px] rounded-xs shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(31, 41, 55, 0.70)', borderColor: '#1f2937' }}>
                         <span className="text-[9px] text-white font-medium truncate">Bloqueo Temp.</span>
                       </div>
                     )}
 
                     {/* Suite A */}
                     {rowIdx === 3 && (
-                      <div className="absolute left-[62.5%] top-1 bottom-1 w-[calc(37.5%-4px)] ml-[2px] rounded shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(59, 130, 246, 0.70)', borderColor: '#2563eb' }}>
+                      <div className="absolute left-[62.5%] top-1 bottom-1 w-[calc(37.5%-4px)] ml-[2px] rounded-xs shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(59, 130, 246, 0.70)', borderColor: '#2563eb' }}>
                         <span className="text-[9px] font-medium truncate" style={{ color: '#2e251a' }}>Huésped 3</span>
                       </div>
                     )}
 
                     {/* Suite B */}
                     {rowIdx === 4 && (
-                      <div className="absolute left-[12.5%] top-1 bottom-1 w-[calc(50%-4px)] ml-[2px] rounded shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(16, 185, 129, 0.70)', borderColor: '#059669' }}>
+                      <div className="absolute left-[12.5%] top-1 bottom-1 w-[calc(50%-4px)] ml-[2px] rounded-xs shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(16, 185, 129, 0.70)', borderColor: '#059669' }}>
                         <span className="text-[9px] font-medium truncate" style={{ color: '#2e251a' }}>Huésped 4</span>
                       </div>
                     )}
@@ -196,14 +196,14 @@ export function InteractiveCalendar() {
 
                     {/* Doble 1 */}
                     {rowIdx === 6 && (
-                      <div className="absolute left-[0%] top-1 bottom-1 w-[calc(12.5%-4px)] ml-[2px] rounded shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(107, 114, 128, 0.70)', borderColor: '#4b5563' }}>
+                      <div className="absolute left-[0%] top-1 bottom-1 w-[calc(12.5%-4px)] ml-[2px] rounded-xs shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(107, 114, 128, 0.70)', borderColor: '#4b5563' }}>
                         <span className="text-[9px] text-white font-medium truncate">H. 5 (Out)</span>
                       </div>
                     )}
 
                     {/* Doble 2 */}
                     {rowIdx === 7 && (
-                      <div className="absolute left-[75%] top-1 bottom-1 w-[calc(25%-4px)] ml-[2px] rounded shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(245, 158, 11, 0.70)', borderColor: '#d97706' }}>
+                      <div className="absolute left-[75%] top-1 bottom-1 w-[calc(25%-4px)] ml-[2px] rounded-xs shadow-sm border flex items-center px-2" style={{ backgroundColor: 'rgba(245, 158, 11, 0.70)', borderColor: '#d97706' }}>
                         <span className="text-[9px] font-medium truncate" style={{ color: '#2e251a' }}>Huésped 6</span>
                       </div>
                     )}
@@ -218,7 +218,7 @@ export function InteractiveCalendar() {
         </div>
 
         {/* Toast 1: Guardando... */}
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-stone-700 px-4 py-2 rounded-lg shadow-xl border flex items-center gap-2 z-50 opacity-0 bg-white" style={{ borderColor: '#dfd6c2', animation: 'saas-toast1-anim 16s ease-in-out infinite' }}>
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-stone-700 px-4 py-2 rounded-xs shadow-xl border flex items-center gap-2 z-50 opacity-0 bg-white" style={{ borderColor: '#dfd6c2', animation: 'saas-toast1-anim 16s ease-in-out infinite' }}>
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="animate-spin text-stone-400">
             <path d="M21 12a9 9 0 1 1-6.219-8.56"></path>
           </svg>
@@ -226,7 +226,7 @@ export function InteractiveCalendar() {
         </div>
 
         {/* Toast 2: Guardado! */}
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-white px-4 py-2 rounded-lg shadow-xl border flex items-center gap-2 z-50 opacity-0" style={{ backgroundColor: '#4b6f50', borderColor: '#3d5a41', animation: 'saas-toast2-anim 16s ease-in-out infinite' }}>
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-white px-4 py-2 rounded-xs shadow-xl border flex items-center gap-2 z-50 opacity-0" style={{ backgroundColor: '#4b6f50', borderColor: '#3d5a41', animation: 'saas-toast2-anim 16s ease-in-out infinite' }}>
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
             <polyline points="20 6 9 17 4 12"></polyline>
           </svg>

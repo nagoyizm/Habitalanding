@@ -52,10 +52,10 @@ export function Pricing() {
   ];
 
   return (
-    <section id="pricing" className="scroll-mt-0 py-10 md:py-16 bg-[#FAF7F2]">
-      <div className="container mx-auto px-4 md:px-6">
+    <section id="pricing" className="scroll-mt-0 py-10 md:py-16 bg-[#F5EFE4]">
+      <div className="container mx-auto px-4 md:px-6 max-w-[1200px]">
         <AnimatedSection className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold text-stone-900 mb-4">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-950 mb-4">
             Planes diseñados para tu crecimiento
           </h2>
           <p className="text-base md:text-lg text-stone-600">
@@ -98,20 +98,20 @@ interface PlanItem {
 function PlanCard({ plan }: { plan: PlanItem }) {
   return (
     <div 
-      className={`relative flex flex-col rounded-3xl h-full transition-transform duration-300 hover:shadow-lg p-6 ${
+      className={`relative flex flex-col rounded-xs h-full transition-transform duration-300 hover:shadow-lg p-6 ${
         plan.highlighted 
-          ? 'bg-[#F4F9F6] text-stone-900 shadow-xl shadow-primary-900/10 border-2 border-primary-500' 
+          ? 'bg-primary-50 text-primary-950 shadow-xl shadow-primary-800/10 border-2 border-primary-700' 
           : 'bg-white border border-stone-200'
       }`}
     >
       {plan.highlighted && (
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-primary-400 to-primary-500 text-white text-[10px] font-bold uppercase tracking-wider py-1 px-3 rounded-full">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-accent-400 to-accent-500 text-primary-950 text-[10px] font-bold uppercase tracking-wider py-1 px-3 rounded-xs">
           Más popular
         </div>
       )}
       
       <div className="mb-6">
-        <h3 className="font-heading font-bold mb-1 text-stone-900 text-xl">
+        <h3 className="font-heading font-bold mb-1 text-primary-950 text-xl">
           {plan.name}
         </h3>
         <p className="text-stone-600 leading-snug text-sm h-10">
@@ -122,7 +122,7 @@ function PlanCard({ plan }: { plan: PlanItem }) {
       <ul className="flex-1 space-y-3 mb-6 mt-4">
         {plan.features.map((feature: string) => (
           <li key={feature} className="flex items-start gap-2">
-            <Check className={`w-3.5 h-3.5 shrink-0 mt-0.5 ${plan.highlighted ? 'text-primary-600' : 'text-primary-500'}`} />
+            <Check className={`w-3.5 h-3.5 shrink-0 mt-0.5 ${plan.highlighted ? 'text-accent-600' : 'text-primary-600'}`} />
             <span className="text-stone-700 leading-snug text-sm">
               {feature}
             </span>
@@ -135,11 +135,11 @@ function PlanCard({ plan }: { plan: PlanItem }) {
 
 function WebPlanCard({ plan }: { plan: PlanItem }) {
   return (
-    <div className="relative flex flex-col md:flex-row items-center justify-between p-4 md:p-6 rounded-3xl bg-white border border-stone-200 transition-transform duration-300 hover:shadow-lg gap-4 md:gap-8">
+    <div className="relative flex flex-col md:flex-row items-center justify-between p-4 md:p-6 rounded-xs bg-white border border-stone-200 transition-transform duration-300 hover:shadow-lg gap-4 md:gap-8">
       
       {/* Info y Precio */}
       <div className="flex-1 min-w-0">
-        <h3 className="font-heading font-bold text-xl text-stone-900 mb-1">
+        <h3 className="font-heading font-bold text-xl text-primary-950 mb-1">
           {plan.name}
         </h3>
         <p className="text-stone-600 text-sm leading-snug mb-3 max-w-xs">
@@ -152,7 +152,7 @@ function WebPlanCard({ plan }: { plan: PlanItem }) {
         <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
           {plan.features.map((feature: string) => (
             <li key={feature} className="flex items-start gap-2">
-              <Check className="w-4 h-4 shrink-0 text-primary-500" />
+              <Check className="w-4 h-4 shrink-0 text-primary-600" />
               <span className="text-stone-700 text-sm leading-snug">
                 {feature}
               </span>

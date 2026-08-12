@@ -148,12 +148,12 @@ export function WorkflowAnimation() {
         .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
       `}} />
 
-      <div className="container mx-auto px-4 md:px-6 relative z-10">
+      <div className="container mx-auto px-4 md:px-6 max-w-[1200px] relative z-10">
 
         {/* ========================================================= */}
         {/* VISTA MÓVIL: CARROUSEL / TARJETAS PASO A PASO (< md)     */}
         {/* ========================================================= */}
-        <div className="block md:hidden w-full max-w-md mx-auto bg-stone-50 rounded-3xl shadow-xl border border-stone-200 p-5 sm:p-6 relative overflow-hidden">
+        <div className="block md:hidden w-full max-w-md mx-auto bg-stone-50 rounded-xs shadow-xl border border-stone-200 p-5 sm:p-6 relative overflow-hidden">
           
           {/* Header */}
           <div className="text-center mb-6">
@@ -166,9 +166,9 @@ export function WorkflowAnimation() {
           </div>
 
           {/* Stepper Tabs */}
-          <div className="flex items-center justify-between gap-1 mb-6 bg-white p-1.5 rounded-2xl border border-stone-200 shadow-sm relative">
+          <div className="flex items-center justify-between gap-1 mb-6 bg-white p-1.5 rounded-xs border border-stone-200 shadow-sm relative">
             {/* Progress line indicator */}
-            <div className="absolute bottom-0 left-2 right-2 h-1 bg-stone-100 rounded-full overflow-hidden">
+            <div className="absolute bottom-0 left-2 right-2 h-1 bg-stone-100 overflow-hidden">
               <div 
                 className="h-full bg-primary-500 transition-all duration-500"
                 style={{ width: `${((activeMobileStep - 1) / 3) * 100}%` }}
@@ -187,7 +187,7 @@ export function WorkflowAnimation() {
               return (
                 <div
                   key={node.id}
-                  className={`flex-1 flex flex-col items-center py-2 px-1 rounded-xl transition-all duration-300 relative z-10 ${
+                  className={`flex-1 flex flex-col items-center py-2 px-1 rounded-xs transition-all duration-300 relative z-10 ${
                     isActive 
                       ? 'bg-primary-600 text-white shadow-md scale-105' 
                       : isPast
@@ -214,13 +214,13 @@ export function WorkflowAnimation() {
                 : 'opacity-0 scale-95 pointer-events-none absolute inset-0'
             }`}>
               <div className="flex flex-col items-center w-full">
-                <div className="bg-blue-50 text-blue-700 text-[11px] font-bold px-3 py-1 rounded-full mb-3 border border-blue-100 flex items-center gap-1.5">
+                <div className="bg-blue-50 text-blue-700 text-[11px] font-bold px-3 py-1 mb-3 border border-blue-100 flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-blue-500 animate-ping" />
                   Paso 1 · Reserva y Calendario
                 </div>
 
                 {/* Simulated Calendar UI */}
-                <div className={`relative z-20 bg-white border border-stone-200 rounded-xl p-3 w-full shadow-md transition-all duration-700 transform origin-top mb-3 ${
+                <div className={`relative z-20 bg-white border border-stone-200 rounded-xs p-3 w-full shadow-md transition-all duration-700 transform origin-top mb-3 ${
                   step >= 0.5 ? 'opacity-100 scale-100 translate-y-0' : 'opacity-0 scale-90 -translate-y-4'
                 }`}>
                   <div className="text-[10px] font-bold text-stone-500 mb-2 uppercase tracking-wider flex items-center justify-between">
@@ -233,13 +233,13 @@ export function WorkflowAnimation() {
                      <div className="w-1/4 text-center text-[9px] text-stone-400 font-semibold">16</div>
                      <div className="w-1/4 text-center text-[9px] text-stone-400 font-semibold">17</div>
                   </div>
-                  <div className="flex gap-1 relative h-7 bg-stone-50 rounded p-0.5 border border-stone-100">
+                  <div className="flex gap-1 relative h-7 bg-stone-50 rounded-xs p-0.5 border border-stone-100">
                      <div className="w-1/4 border-r border-stone-200/50"></div>
                      <div className="w-1/4 border-r border-stone-200/50"></div>
                      <div className="w-1/4 border-r border-stone-200/50"></div>
                      <div className="w-1/4"></div>
                      {/* Drag Bar */}
-                     <div className="absolute top-0.5 bottom-0.5 left-[calc(25%+2px)] bg-blue-500 rounded text-[10px] font-bold text-white flex items-center px-2 overflow-hidden whitespace-nowrap transition-all duration-1000 ease-out shadow-sm"
+                     <div className="absolute top-0.5 bottom-0.5 left-[calc(25%+2px)] bg-blue-500 rounded-xs text-[10px] font-bold text-white flex items-center px-2 overflow-hidden whitespace-nowrap transition-all duration-1000 ease-out shadow-sm"
                           style={{ width: isDragging || step >= 1 ? 'calc(75% - 4px)' : '0%', opacity: isDragging || step >= 1 ? 1 : 0 }}>
                           Carlos M.
                      </div>
@@ -252,11 +252,11 @@ export function WorkflowAnimation() {
                 }`} />
 
                 {/* Guest Card */}
-                <div className={`relative z-10 bg-white border border-blue-100 rounded-2xl p-4 w-full shadow-md transition-all duration-700 transform ${
+                <div className={`relative z-10 bg-white border border-blue-100 rounded-xs p-4 w-full shadow-md transition-all duration-700 transform ${
                   step >= 1 ? 'opacity-100 scale-100 translate-y-0' : 'opacity-0 scale-95 translate-y-2'
                 }`}>
                   <div className="flex items-center gap-3 mb-3">
-                    <div className="bg-blue-100 p-2.5 rounded-2xl text-blue-700 shrink-0">
+                    <div className="bg-blue-100 p-2.5 rounded-xs text-blue-700 shrink-0">
                       <User className="w-5 h-5" />
                     </div>
                     <div>
@@ -264,7 +264,7 @@ export function WorkflowAnimation() {
                       <p className="text-blue-600 text-xs font-medium">Reserva #1042</p>
                     </div>
                   </div>
-                  <div className="space-y-1 text-xs text-blue-800 bg-blue-50 p-2.5 rounded-xl border border-blue-100/50">
+                  <div className="space-y-1 text-xs text-blue-800 bg-blue-50 p-2.5 rounded-xs border border-blue-100/50">
                     <p className="flex justify-between"><span>Noches:</span> <strong>3</strong></p>
                     <p className="flex justify-between"><span>Huéspedes:</span> <strong>2</strong></p>
                   </div>
@@ -279,17 +279,17 @@ export function WorkflowAnimation() {
                 : 'opacity-0 scale-95 pointer-events-none absolute inset-0'
             }`}>
               <div className="flex flex-col items-center w-full">
-                <div className="bg-emerald-50 text-emerald-700 text-[11px] font-bold px-3 py-1 rounded-full mb-3 border border-emerald-100 flex items-center gap-1.5">
+                <div className="bg-emerald-50 text-emerald-700 text-[11px] font-bold px-3 py-1 mb-3 border border-emerald-100 flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
                   Paso 2 · Estancia Activa
                 </div>
 
-                <div className="bg-white border border-emerald-100 rounded-2xl p-4 w-full shadow-md overflow-hidden relative mb-3">
-                  <div className="absolute right-3 top-3 bg-emerald-500 text-white text-[9px] uppercase font-bold px-3 py-1 rounded-full shadow-sm">
+                <div className="bg-white border border-emerald-100 rounded-xs p-4 w-full shadow-md overflow-hidden relative mb-3">
+                  <div className="absolute right-3 top-3 bg-emerald-500 text-white text-[9px] uppercase font-bold px-3 py-1 shadow-sm">
                     Ocupada
                   </div>
                   <div className="flex items-center gap-3">
-                    <div className="bg-emerald-100 p-2.5 rounded-2xl text-emerald-700 shrink-0">
+                    <div className="bg-emerald-100 p-2.5 rounded-xs text-emerald-700 shrink-0">
                       <BedDouble className="w-5 h-5" />
                     </div>
                     <div>
@@ -301,13 +301,13 @@ export function WorkflowAnimation() {
 
                 <div className="w-0.5 h-3 bg-emerald-200 mb-2" />
 
-                <div className="w-full bg-emerald-50 text-emerald-700 px-3.5 py-2.5 rounded-xl text-xs font-bold border border-emerald-100 flex items-center gap-2 shadow-sm mb-2">
+                <div className="w-full bg-emerald-50 text-emerald-700 px-3.5 py-2.5 rounded-xs text-xs font-bold border border-emerald-100 flex items-center gap-2 shadow-sm mb-2">
                   <Coffee className="w-4 h-4 text-emerald-600"/> Desayuno a la cama incluido
                 </div>
 
                 <div className="w-0.5 h-3 bg-emerald-200 mb-2" />
 
-                <div className="w-full bg-emerald-50 text-emerald-700 px-3.5 py-2.5 rounded-xl text-xs font-bold border border-emerald-100 flex items-center gap-2 shadow-sm">
+                <div className="w-full bg-emerald-50 text-emerald-700 px-3.5 py-2.5 rounded-xs text-xs font-bold border border-emerald-100 flex items-center gap-2 shadow-sm">
                   <Wifi className="w-4 h-4 text-emerald-600"/> WiFi Premium de alta velocidad
                 </div>
               </div>
@@ -320,24 +320,24 @@ export function WorkflowAnimation() {
                 : 'opacity-0 scale-95 pointer-events-none absolute inset-0'
             }`}>
               <div className="flex flex-col items-center w-full">
-                <div className="bg-amber-50 text-amber-700 text-[11px] font-bold px-3 py-1 rounded-full mb-3 border border-amber-100 flex items-center gap-1.5">
+                <div className="bg-amber-50 text-amber-700 text-[11px] font-bold px-3 py-1 mb-3 border border-amber-100 flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-amber-500 animate-ping" />
                   Paso 3 · Check-out y Registro
                 </div>
 
-                <div className="bg-white border border-stone-200 rounded-2xl p-4 w-full shadow-sm text-center mb-3">
+                <div className="bg-white border border-stone-200 rounded-xs p-4 w-full shadow-sm text-center mb-3">
                   <Database className="w-6 h-6 text-stone-400 mx-auto mb-1" />
                   <p className="text-[10px] text-stone-500 font-bold uppercase tracking-wider">Pasajero guardado en historial</p>
                 </div>
 
                 <div className="w-0.5 h-4 bg-amber-300 mb-3" />
 
-                <div className="bg-white border border-amber-200 rounded-2xl p-4 w-full shadow-md overflow-hidden relative">
-                  <div className="absolute right-3 top-3 bg-amber-500 text-white text-[9px] uppercase font-bold px-3 py-1 rounded-full shadow-sm">
+                <div className="bg-white border border-amber-200 rounded-xs p-4 w-full shadow-md overflow-hidden relative">
+                  <div className="absolute right-3 top-3 bg-amber-500 text-white text-[9px] uppercase font-bold px-3 py-1 shadow-sm">
                     Falta Mantención
                   </div>
                   <div className="flex items-center gap-3">
-                    <div className="bg-amber-100 p-2.5 rounded-2xl text-amber-700 shrink-0">
+                    <div className="bg-amber-100 p-2.5 rounded-xs text-amber-700 shrink-0">
                       <Brush className="w-5 h-5 animate-pulse" />
                     </div>
                     <div>
@@ -356,12 +356,12 @@ export function WorkflowAnimation() {
                 : 'opacity-0 scale-95 pointer-events-none absolute inset-0'
             }`}>
               <div className="flex flex-col items-center w-full">
-                <div className="bg-emerald-50 text-emerald-700 text-[11px] font-bold px-3 py-1 rounded-full mb-3 border border-emerald-100 flex items-center gap-1.5">
+                <div className="bg-emerald-50 text-emerald-700 text-[11px] font-bold px-3 py-1 mb-3 border border-emerald-100 flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
                   Paso 4 · Limpieza Completada
                 </div>
 
-                <div className="bg-emerald-500 text-white border border-emerald-400 rounded-2xl p-5 w-full shadow-lg overflow-hidden relative mb-3">
+                <div className="bg-emerald-500 text-white border border-emerald-400 rounded-xs p-5 w-full shadow-lg overflow-hidden relative mb-3">
                   <div className="flex justify-center mb-2 relative">
                      <div className="absolute inset-0 bg-emerald-400 blur-lg opacity-60 animate-pulse" />
                      <Sparkles className="w-8 h-8 text-white relative z-10" />
@@ -370,7 +370,7 @@ export function WorkflowAnimation() {
                   <p className="text-emerald-100 text-xs text-center mb-3">Habitación impecable y sanitizada</p>
                   
                   <div className="flex justify-center">
-                    <div className="bg-white text-emerald-700 px-3 py-1 rounded-full flex items-center gap-1.5 text-xs font-bold shadow-sm">
+                    <div className="bg-white text-emerald-700 px-3 py-1 flex items-center gap-1.5 text-xs font-bold shadow-sm">
                       <CheckCircle2 className="w-3.5 h-3.5" /> DISPONIBLE
                     </div>
                   </div>
@@ -378,7 +378,7 @@ export function WorkflowAnimation() {
 
                 <div className="w-0.5 h-3 bg-emerald-300 mb-2" />
 
-                <div className="bg-white border-l-4 border-emerald-500 rounded-xl p-3.5 w-full shadow-md">
+                <div className="bg-white border-l-4 border-emerald-500 rounded-xs p-3.5 w-full shadow-md">
                   <div className="flex gap-3 items-center">
                     <Bell className="w-5 h-5 text-emerald-500 shrink-0 animate-[bounce_2s_infinite]" />
                     <div>
@@ -398,7 +398,7 @@ export function WorkflowAnimation() {
         {/* ========================================================= */}
         <div className="hidden md:block w-full overflow-x-auto scrollbar-hide pb-8">
           
-          <div className="w-[1000px] md:w-full max-w-6xl mx-auto bg-stone-50 rounded-3xl shadow-xl border border-stone-200 p-8 md:p-12 relative overflow-hidden">
+          <div className="w-[1000px] md:w-full max-w-6xl mx-auto bg-stone-50 rounded-xs shadow-xl border border-stone-200 p-8 md:p-12 relative overflow-hidden">
 
             {/* Title inside the container */}
             <div className="text-center mb-10 md:mb-14">
@@ -414,9 +414,9 @@ export function WorkflowAnimation() {
 
             {/* Timeline Nodes */}
             <div className="flex relative w-full mb-12">
-              <div className="absolute top-8 left-[12.5%] right-[12.5%] h-1.5 bg-stone-200 -translate-y-1/2 rounded-full" />
+              <div className="absolute top-8 left-[12.5%] right-[12.5%] h-1.5 bg-stone-200 -translate-y-1/2" />
               
-              <div className="absolute top-8 left-[12.5%] h-1.5 bg-primary-500 -translate-y-1/2 rounded-full transition-all duration-[2000ms] ease-out" 
+              <div className="absolute top-8 left-[12.5%] h-1.5 bg-primary-500 -translate-y-1/2 transition-all duration-[2000ms] ease-out" 
                    style={{ width: step === 0 || step === 0.5 ? '0%' : step === 1 ? '0%' : step === 2 ? '25%' : step === 3 ? '50%' : '75%' }} />
                    
               {[
@@ -430,7 +430,7 @@ export function WorkflowAnimation() {
                 
                 return (
                   <div key={node.id} className="w-1/4 flex flex-col items-center relative z-10">
-                    <div className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-3 shadow-md transition-all duration-500
+                    <div className={`w-16 h-16 rounded-xs flex items-center justify-center mb-3 shadow-md transition-all duration-500
                       ${isActive ? 'bg-primary-600 text-white scale-110' : 
                         isTarget ? 'bg-white text-stone-600 border border-stone-200 scale-100' : 
                         'bg-stone-100 text-transparent border border-transparent scale-50 opacity-0'}
@@ -456,7 +456,7 @@ export function WorkflowAnimation() {
               <div className="flex flex-col items-center w-full relative">
                 
                 {/* Simulated Calendar UI */}
-                <div className={`relative z-20 bg-white border border-stone-200 rounded-xl p-3 w-full shadow-md transition-all duration-700 transform origin-top
+                <div className={`relative z-20 bg-white border border-stone-200 rounded-xs p-3 w-full shadow-md transition-all duration-700 transform origin-top
                   ${step >= 0.5 ? 'opacity-100 scale-100 translate-y-0' : 'opacity-0 scale-90 -translate-y-4 absolute pointer-events-none'}
                 `}>
                   <div className="text-[10px] font-bold text-stone-500 mb-2 uppercase tracking-wider flex items-center justify-between">
@@ -469,13 +469,13 @@ export function WorkflowAnimation() {
                      <div className="w-1/4 text-center text-[8px] text-stone-400">16</div>
                      <div className="w-1/4 text-center text-[8px] text-stone-400">17</div>
                   </div>
-                  <div className="flex gap-1 relative h-6 bg-stone-50 rounded p-0.5 border border-stone-100">
+                  <div className="flex gap-1 relative h-6 bg-stone-50 rounded-xs p-0.5 border border-stone-100">
                      <div className="w-1/4 border-r border-stone-200/50"></div>
                      <div className="w-1/4 border-r border-stone-200/50"></div>
                      <div className="w-1/4 border-r border-stone-200/50"></div>
                      <div className="w-1/4"></div>
                      {/* Drag Bar */}
-                     <div className={`absolute top-0.5 bottom-0.5 left-[calc(25%+2px)] bg-blue-500 rounded text-[9px] font-bold text-white flex items-center px-1.5 overflow-hidden whitespace-nowrap transition-all duration-1000 ease-out`}
+                     <div className={`absolute top-0.5 bottom-0.5 left-[calc(25%+2px)] bg-blue-500 rounded-xs text-[9px] font-bold text-white flex items-center px-1.5 overflow-hidden whitespace-nowrap transition-all duration-1000 ease-out`}
                           style={{ width: isDragging || step >= 1 ? 'calc(75% - 4px)' : '0%', opacity: isDragging || step >= 1 ? 1 : 0 }}>
                           Carlos M.
                      </div>
@@ -488,11 +488,11 @@ export function WorkflowAnimation() {
                 `} />
 
                 {/* Guest Card */}
-                <div className={`relative z-10 bg-white border border-blue-100 rounded-2xl p-5 w-full shadow-lg transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
+                <div className={`relative z-10 bg-white border border-blue-100 rounded-xs p-5 w-full shadow-lg transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
                   ${step >= 1 ? 'opacity-100 scale-100 delay-300' : 'opacity-0 scale-50 absolute pointer-events-none'}
                 `}>
                   <div className="flex items-center gap-3 mb-4">
-                    <div className="bg-blue-100 p-2.5 rounded-2xl text-blue-700 shrink-0">
+                    <div className="bg-blue-100 p-2.5 rounded-xs text-blue-700 shrink-0">
                       <User className="w-5 h-5" />
                     </div>
                     <div>
@@ -500,7 +500,7 @@ export function WorkflowAnimation() {
                       <p className="text-blue-600 text-xs font-medium">Reserva #1042</p>
                     </div>
                   </div>
-                  <div className="space-y-1.5 text-xs text-blue-800 bg-blue-50 p-3 rounded-xl border border-blue-100/50">
+                  <div className="space-y-1.5 text-xs text-blue-800 bg-blue-50 p-3 rounded-xs border border-blue-100/50">
                     <p className="flex justify-between"><span>Noches:</span> <strong>3</strong></p>
                     <p className="flex justify-between"><span>Huéspedes:</span> <strong>2</strong></p>
                   </div>
@@ -511,14 +511,14 @@ export function WorkflowAnimation() {
               <div className="flex flex-col items-center w-full relative">
                 
                 {/* Occupied Room */}
-                <div className={`relative z-30 bg-white border border-emerald-100 rounded-2xl p-5 w-full shadow-lg overflow-hidden transition-all duration-700 transform origin-top
+                <div className={`relative z-30 bg-white border border-emerald-100 rounded-xs p-5 w-full shadow-lg overflow-hidden transition-all duration-700 transform origin-top
                   ${step >= 2 ? 'opacity-100 scale-100 translate-y-0' : 'opacity-0 scale-90 -translate-y-8 absolute pointer-events-none'}
                 `}>
-                  <div className="absolute -right-6 -top-2 bg-emerald-500 text-white text-[10px] uppercase font-bold px-8 py-1.5 rounded-full rotate-12 shadow-sm">
+                  <div className="absolute -right-6 -top-2 bg-emerald-500 text-white text-[10px] uppercase font-bold px-8 py-1.5 rotate-12 shadow-sm">
                     Ocupada
                   </div>
                   <div className="flex items-center gap-3">
-                    <div className="bg-emerald-100 p-2.5 rounded-2xl text-emerald-700 shrink-0">
+                    <div className="bg-emerald-100 p-2.5 rounded-xs text-emerald-700 shrink-0">
                       <BedDouble className="w-5 h-5" />
                     </div>
                     <div>
@@ -534,7 +534,7 @@ export function WorkflowAnimation() {
                 `} />
 
                 {/* Amenity 1 */}
-                <div className={`relative z-20 w-full bg-emerald-50 text-emerald-700 px-3 py-2.5 rounded-xl text-[11px] font-bold border border-emerald-100 flex items-center gap-2 shadow-sm transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
+                <div className={`relative z-20 w-full bg-emerald-50 text-emerald-700 px-3 py-2.5 rounded-xs text-[11px] font-bold border border-emerald-100 flex items-center gap-2 shadow-sm transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
                   ${step >= 2 ? 'opacity-100 scale-100 delay-[800ms]' : 'opacity-0 scale-50 absolute pointer-events-none'}
                 `}>
                   <Coffee className="w-3.5 h-3.5"/> Desayuno a la cama
@@ -546,7 +546,7 @@ export function WorkflowAnimation() {
                 `} />
 
                 {/* Amenity 2 */}
-                <div className={`relative z-10 w-full bg-emerald-50 text-emerald-700 px-3 py-2.5 rounded-xl text-[11px] font-bold border border-emerald-100 flex items-center gap-2 shadow-sm transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
+                <div className={`relative z-10 w-full bg-emerald-50 text-emerald-700 px-3 py-2.5 rounded-xs text-[11px] font-bold border border-emerald-100 flex items-center gap-2 shadow-sm transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
                   ${step >= 2 ? 'opacity-100 scale-100 delay-[1500ms]' : 'opacity-0 scale-50 absolute pointer-events-none'}
                 `}>
                   <Wifi className="w-3.5 h-3.5"/> WiFi Premium
@@ -558,7 +558,7 @@ export function WorkflowAnimation() {
               <div className="flex flex-col items-center w-full relative">
                 
                 {/* DB Node */}
-                <div className={`relative z-20 bg-white border border-stone-200 rounded-2xl p-4 w-full shadow-sm text-center transition-all duration-700 transform origin-top
+                <div className={`relative z-20 bg-white border border-stone-200 rounded-xs p-4 w-full shadow-sm text-center transition-all duration-700 transform origin-top
                   ${step >= 3 ? 'opacity-100 scale-100 translate-y-0' : 'opacity-0 scale-90 -translate-y-8 absolute pointer-events-none'}
                 `}>
                   <Database className="w-6 h-6 text-stone-400 mx-auto mb-2" />
@@ -571,14 +571,14 @@ export function WorkflowAnimation() {
                 `} />
 
                 {/* Dirty Room */}
-                <div className={`relative z-10 bg-white border border-amber-200 rounded-2xl p-5 w-full shadow-lg overflow-hidden transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
+                <div className={`relative z-10 bg-white border border-amber-200 rounded-xs p-5 w-full shadow-lg overflow-hidden transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
                   ${step >= 3 ? 'opacity-100 scale-100 delay-[800ms]' : 'opacity-0 scale-50 absolute pointer-events-none'}
                 `}>
-                  <div className="absolute -right-8 -top-2 bg-amber-500 text-white text-[9px] uppercase font-bold px-8 py-1.5 rounded-full rotate-12 shadow-sm">
+                  <div className="absolute -right-8 -top-2 bg-amber-500 text-white text-[9px] uppercase font-bold px-8 py-1.5 rotate-12 shadow-sm">
                     Falta Mantención
                   </div>
                   <div className="flex items-center gap-3 mb-4 mt-2">
-                    <div className="bg-amber-100 p-2.5 rounded-2xl text-amber-700 shrink-0">
+                    <div className="bg-amber-100 p-2.5 rounded-xs text-amber-700 shrink-0">
                       <Brush className="w-5 h-5 animate-pulse" />
                     </div>
                     <div>
@@ -593,7 +593,7 @@ export function WorkflowAnimation() {
               <div className="flex flex-col items-center w-full relative">
                 
                 {/* Clean Room */}
-                <div className={`relative z-20 bg-emerald-500 text-white border border-emerald-400 rounded-3xl p-6 w-full shadow-xl overflow-hidden transition-all duration-700 transform origin-top
+                <div className={`relative z-20 bg-emerald-500 text-white border border-emerald-400 rounded-xs p-6 w-full shadow-xl overflow-hidden transition-all duration-700 transform origin-top
                   ${step >= 4 ? 'opacity-100 scale-100 translate-y-0 delay-200' : 'opacity-0 scale-90 -translate-y-8 absolute pointer-events-none'}
                 `}>
                   <div className="flex justify-center mb-4 relative">
@@ -604,7 +604,7 @@ export function WorkflowAnimation() {
                   <p className="text-emerald-100 text-[11px] text-center mb-4 leading-snug">Habitación impecable</p>
                   
                   <div className="flex justify-center">
-                    <div className="bg-white text-emerald-700 px-3 py-1.5 rounded-full flex items-center gap-1.5 text-[11px] font-bold shadow-sm">
+                    <div className="bg-white text-emerald-700 px-3 py-1.5 flex items-center gap-1.5 text-[11px] font-bold shadow-sm">
                       <CheckCircle2 className="w-3.5 h-3.5" /> DISPONIBLE
                     </div>
                   </div>
@@ -616,7 +616,7 @@ export function WorkflowAnimation() {
                 `} />
 
                 {/* Notification */}
-                <div className={`relative z-10 bg-white border-l-4 border-emerald-500 rounded-xl p-4 w-full shadow-xl transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
+                <div className={`relative z-10 bg-white border-l-4 border-emerald-500 rounded-xs p-4 w-full shadow-xl transition-all duration-[800ms] ease-[cubic-bezier(0.34,1.56,0.64,1)] transform origin-top
                   ${step >= 4 ? 'opacity-100 scale-100 delay-[1500ms]' : 'opacity-0 scale-50 absolute pointer-events-none'}
                 `}>
                   <div className="flex gap-3">

@@ -6,39 +6,45 @@
     "colorMeta": {
       "primary": {
         "role": "primary",
-        "displayName": "Verde Bosque",
-        "canonical": "#3f8f6b",
-        "tonalRamp": ["#244c3b", "#2b5c46", "#337357", "#3f8f6b", "#54b086", "#7acaa4", "#a9e0c5", "#d1efe0"]
+        "displayName": "Bosque",
+        "canonical": "#1C3A28",
+        "tonalRamp": ["#0B1B12", "#142B1E", "#1C3A28", "#264A31", "#33603F", "#4C7A56", "#6F9A76", "#A2C2A4"]
       },
       "primary-deep": {
         "role": "primary",
-        "displayName": "Verde Bosque Profundo",
-        "canonical": "#337357",
-        "tonalRamp": ["#1d4634", "#244c3b", "#2b5c46", "#337357", "#3f8f6b", "#54b086", "#7acaa4", "#a9e0c5"]
+        "displayName": "Bosque Profundo",
+        "canonical": "#0B1B12",
+        "tonalRamp": ["#060f0a", "#0B1B12", "#142B1E", "#1C3A28", "#264A31", "#33603F", "#4C7A56", "#6F9A76"]
       },
       "primary-soft": {
         "role": "primary",
-        "displayName": "Verde Bosque Claro",
-        "canonical": "#eaf8f0",
-        "tonalRamp": ["#244c3b", "#2b5c46", "#337357", "#3f8f6b", "#54b086", "#7acaa4", "#d1efe0", "#eaf8f0"]
+        "displayName": "Bosque Claro",
+        "canonical": "#F3F7F2",
+        "tonalRamp": ["#264A31", "#33603F", "#4C7A56", "#6F9A76", "#A2C2A4", "#C9DCC9", "#E4EDE4", "#F3F7F2"]
+      },
+      "accent": {
+        "role": "accent",
+        "displayName": "Ámbar",
+        "canonical": "#D99A2B",
+        "tonalRamp": ["#653F1C", "#7A4C1D", "#965F1C", "#BC7E1F", "#D99A2B", "#E5A63F", "#EEBE6C", "#F5D69F"]
       },
       "cream": {
         "role": "neutral",
         "displayName": "Crema Cabaña",
-        "canonical": "#FEFDF9",
-        "tonalRamp": ["#8a8074", "#a89e92", "#c2b8ac", "#d9d0c5", "#ece4d9", "#f5efe6", "#faf5ee", "#FEFDF9"]
+        "canonical": "#FBF7F0",
+        "tonalRamp": ["#8a8074", "#a89e92", "#c2b8ac", "#d9d0c5", "#ece4d9", "#f5efe6", "#faf6ee", "#FBF7F0"]
       },
       "cream-warm": {
         "role": "neutral",
         "displayName": "Crema Térmica",
-        "canonical": "#FAF7F2",
-        "tonalRamp": ["#8a7f6f", "#a89d8c", "#c4b8a5", "#dccfc0", "#eee2d4", "#f5ebe0", "#f8f0e6", "#FAF7F2"]
+        "canonical": "#F5EFE4",
+        "tonalRamp": ["#8a7f6f", "#a89d8c", "#c4b8a5", "#dccfc0", "#eee2d4", "#f5ebe0", "#f5efe4", "#F5EFE4"]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "Tinta",
-        "canonical": "#252A26",
-        "tonalRamp": ["#0b0e0c", "#141a17", "#1e2621", "#2a322c", "#3a453e", "#4f5c54", "#67746c", "#7f8c84"]
+        "displayName": "Tinta Bosque",
+        "canonical": "#1C2B22",
+        "tonalRamp": ["#0b1210", "#101c16", "#1C2B22", "#24382c", "#33503d", "#45644e", "#5a7a64", "#71907b"]
       },
       "paper": {
         "role": "neutral",
