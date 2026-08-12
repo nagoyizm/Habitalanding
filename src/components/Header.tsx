@@ -1,30 +1,55 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import { Logo } from "./Logo";
 
 export function Header() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 32);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const bar =
+    scrolled
+      ? "bg-background/90 backdrop-blur-md border-b border-stone-200/80 shadow-[0_1px_0_rgba(20,43,30,0.03)]"
+      : "bg-transparent border-b border-transparent";
+
+  const link = scrolled
+    ? "text-stone-700 hover:text-primary-700"
+    : "text-stone-200/90 hover:text-white";
+
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-stone-200">
-      <div className="container mx-auto px-4 md:px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity">
-          <div className="flex items-center justify-center w-9 h-9 rounded-full overflow-hidden shrink-0">
-            <Image src="/logo-habita-round.png" alt="agendio Logo" width={36} height={36} />
-          </div>
-          <span style={{ fontFamily: '"mooxy", sans-serif', fontSize: '24px', fontWeight: 800, color: '#252A26', letterSpacing: '0.15em', marginTop: '2px' }}>
-            agendio
-          </span>
-        </Link>
+    <header
+      className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-300 ${bar}`}
+    >
+      <div className="container mx-auto px-4 md:px-6 max-w-[1200px] h-16 flex items-center justify-between">
+        <Logo dark={!scrolled} />
 
         <nav className="hidden md:flex items-center gap-8">
-          <Link href="#features" className="text-sm font-medium text-stone-600 hover:text-primary-600 transition-colors">
+          <Link
+            href="#features"
+            className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
+          >
             Características
           </Link>
-          <Link href="#pricing" className="text-sm font-medium text-stone-600 hover:text-primary-600 transition-colors">
+          <Link
+            href="#pricing"
+            className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
+          >
             Planes
           </Link>
         </nav>
 
         <div className="flex items-center">
-          <Link href="https://app.agendio.cl/login" className="bg-primary-600 hover:bg-primary-700 text-white text-sm font-bold px-6 py-2.5 rounded-xl transition-all active:scale-95 shadow-sm">
+          <Link
+            href="https://app.agendio.cl/login"
+            className="bg-primary-800 hover:bg-primary-900 text-white text-sm font-semibold px-5 py-2.5 rounded-xs border border-primary-900 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-2"
+          >
             Iniciar Sesión
           </Link>
         </div>
