@@ -82,7 +82,7 @@ export function Hero() {
           </div>
 
           {/* Firma — mockup de reserva online en vivo */}
-          <div className="w-full lg:w-[45%] relative z-30 animate-hero-fg lg:pl-2" style={{ animationDelay: '0.5s' }}>
+          <div className="w-full lg:w-[38%] relative z-30 animate-hero-fg lg:pl-2" style={{ animationDelay: '0.5s' }}>
             <div className="relative animate-float">
               {/* Resplandor ámbar */}
               <div className="absolute -inset-5 rounded-[2rem] bg-accent-500/25 blur-2xl pointer-events-none" aria-hidden="true" />
@@ -102,7 +102,9 @@ export function Hero() {
 
               {/* Insignia flotante */}
               <div className="absolute left-1/2 -translate-x-1/2 -bottom-4 bg-accent-500 text-primary-950 font-bold text-sm px-4 py-2 rounded-xs shadow-lg shadow-accent-500/40 z-[60] whitespace-nowrap">
-                Disponibilidad en vivo
+                <span className="animate-typewriter animate-caret" style={{ animationDelay: '1.4s' }}>
+                  Disponibilidad en vivo
+                </span>
               </div>
             </div>
           </div>

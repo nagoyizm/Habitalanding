@@ -43,6 +43,12 @@ export function Header() {
           >
             Planes
           </Link>
+          <Link
+            href="#cotizar"
+            className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
+          >
+            Cotizar
+          </Link>
         </nav>
 
         <div className="flex items-center">

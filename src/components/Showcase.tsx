@@ -64,14 +64,18 @@ export function Showcase() {
           <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.3em] text-accent-600 mb-4">
             El producto en acción
           </p>
-          <h2 className="font-heading text-4xl md:text-6xl font-bold text-primary-950 leading-[1.12] text-balance">
-            Cada pieza de tu operación, en su lugar.
+          <h2 className="font-heading text-[clamp(2.5rem,6vw,5.5rem)] font-bold text-primary-950 leading-[1.08] text-balance tracking-[-0.02em]">
+            Cada pieza de tu operación,{" "}
+            <span className="relative inline-block text-accent-600">
+              en su lugar.
+              <span className="absolute -bottom-1 left-0 w-full h-[0.12em] bg-accent-400/40 -z-10" aria-hidden="true" />
+            </span>
           </h2>
         </AnimatedSection>
 
         <div className="space-y-32">
           {sections.map((section, idx) => (
-            <div key={section.title} id={`showcase-${idx}`} className="scroll-mt-16 md:scroll-mt-20 flex flex-col items-center gap-12 lg:gap-16 w-full">
+            <div key={section.title} id={`showcase-${idx}`} className="scroll-mt-0 min-h-[100svh] flex flex-col items-center justify-center gap-12 lg:gap-16 w-full">
               <div className={`w-full flex flex-col gap-12 lg:gap-20 items-center ${section.reversed ? 'lg:flex-row-reverse' : 'lg:flex-row'}`}>
 
               {/* Texto */}

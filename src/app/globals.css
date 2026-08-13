@@ -221,6 +221,39 @@ h1, h2, h3, h4, h5, h6 {
   animation: float-slow 6s var(--ease-in-out-expo) infinite;
 }
 
+/* Typewriter — escribirse, pausar, borrar y repetir */
+@keyframes typing-loop {
+  0%   { clip-path: inset(0 100% 0 0); }
+  10%  { clip-path: inset(0 100% 0 0); }
+  38%  { clip-path: inset(0 0 0 0); }
+  55%  { clip-path: inset(0 0 0 0); }
+  72%  { clip-path: inset(0 100% 0 0); }
+  100% { clip-path: inset(0 100% 0 0); }
+}
+
+@keyframes caret-blink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+
+.animate-typewriter {
+  display: inline-block;
+  white-space: nowrap;
+  clip-path: inset(0 100% 0 0);
+  animation: typing-loop 9s linear infinite;
+}
+
+.animate-caret::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: text-bottom;
+  background: currentColor;
+  animation: caret-blink 0.7s step-end infinite;
+}
+
 /* Accesibilidad: apaga todo el movimiento */
 @media (prefers-reduced-motion: reduce) {
   *,
