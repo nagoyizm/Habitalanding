@@ -44,7 +44,7 @@ export function QuoteForm() {
   };
 
   return (
-    <section id="cotizar" className="py-12 md:py-20 bg-[#F5EFE4]">
+    <section id="cotizar" className="scroll-mt-16 py-12 md:py-20 bg-[#F5EFE4]">
       <div className="container mx-auto px-4 md:px-6 max-w-[1200px]">
         <AnimatedSection className="max-w-xl mx-auto bg-white rounded-xs shadow-xl shadow-stone-200/50 p-8 md:p-10 border border-primary-100">
           <div className="text-center mb-8">

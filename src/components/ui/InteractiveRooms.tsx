@@ -85,7 +85,7 @@ export function InteractiveRooms() {
   }
 
   return (
-    <div className="relative w-full h-full overflow-hidden" style={{ backgroundColor: '#f4f9f9' }}>
+    <div className="relative w-full h-full overflow-hidden" style={{ backgroundColor: '#F5EFE4' }}>
       
       {/* Slider Wrapper (moves up to reveal video) */}
       <div 
@@ -97,50 +97,50 @@ export function InteractiveRooms() {
         <div className="w-full h-1/2 relative flex flex-col font-sans">
           
           {/* Header with KPIs */}
-          <div className="border-b px-4 py-3 shrink-0 shadow-sm relative z-10 bg-white" style={{ borderColor: '#e2e8f0' }}>
+          <div className="border-b px-4 py-3 shrink-0 shadow-sm relative z-10 bg-white" style={{ borderColor: '#E5DCCB' }}>
             <div className="flex items-center gap-4 mb-2">
-              <div className="font-sans font-bold text-sm" style={{ color: '#0f172a' }}>Estado de Habitaciones</div>
+              <div className="font-sans font-bold text-sm" style={{ color: '#1C3A28' }}>Estado de Habitaciones</div>
             </div>
             
             <div className="grid grid-cols-4 gap-2 pb-0.5">
               {/* Ocupación */}
-              <div className="bg-white p-2 rounded-xs border shadow-sm" style={{ borderColor: '#e2e8f0' }}>
-                 <div className="text-[9px] font-bold text-slate-500 mb-0.5 tracking-wide">OCUPACIÓN</div>
-                 <div className="text-xl font-black" style={{ color: '#0f172a' }}>25%</div>
-                 <div className="w-full bg-slate-100 h-1 mt-1.5 overflow-hidden">
-                    <div className="bg-emerald-700 h-full w-1/4"></div>
+              <div className="bg-white p-2 rounded-xs border shadow-sm" style={{ borderColor: '#C9DCC9' }}>
+                 <div className="text-[9px] font-bold text-primary-600 mb-0.5 tracking-wide">OCUPACIÓN</div>
+                 <div className="text-xl font-black" style={{ color: '#1C3A28' }}>25%</div>
+                 <div className="w-full bg-primary-100 h-1 mt-1.5 overflow-hidden">
+                    <div className="bg-primary-600 h-full w-1/4"></div>
                  </div>
               </div>
               
               {/* Listas */}
-              <div className="p-2 rounded-xs border shadow-sm transition-colors duration-500" style={{ borderColor: isClean ? '#a7f3d0' : '#e2e8f0', background: isClean ? '#f0fdf4' : 'white' }}>
-                 <div className="text-[9px] font-bold flex items-center gap-1 mb-0.5 tracking-wide transition-colors duration-500" style={{ color: isClean ? '#047857' : '#64748b' }}>
+              <div className="p-2 rounded-xs border shadow-sm transition-colors duration-500" style={{ borderColor: isClean ? '#A2C2A4' : '#E5DCCB', background: isClean ? '#F3F7F2' : 'white' }}>
+                 <div className="text-[9px] font-bold flex items-center gap-1 mb-0.5 tracking-wide transition-colors duration-500" style={{ color: isClean ? '#33603F' : '#8A7A63' }}>
                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> 
                    LISTAS
                  </div>
-                 <div className="text-xl font-black transition-colors duration-500" style={{ color: isClean ? '#065f46' : '#0f172a' }}>
+                 <div className="text-xl font-black transition-colors duration-500" style={{ color: isClean ? '#1C3A28' : '#1C3A28' }}>
                    {isClean ? '3' : '2'}
                  </div>
               </div>
               
               {/* Sin limpieza */}
-              <div className="p-2 rounded-xs border shadow-sm transition-colors duration-500" style={{ borderColor: !isClean ? '#fca5a5' : '#e2e8f0', background: !isClean ? '#fef2f2' : 'white' }}>
-                 <div className="text-[9px] font-bold flex items-center gap-1 mb-0.5 tracking-wide transition-colors duration-500" style={{ color: !isClean ? '#b91c1c' : '#64748b' }}>
+              <div className="p-2 rounded-xs border shadow-sm transition-colors duration-500" style={{ borderColor: !isClean ? '#E5A63F' : '#E5DCCB', background: !isClean ? '#FDF6EC' : 'white' }}>
+                 <div className="text-[9px] font-bold flex items-center gap-1 mb-0.5 tracking-wide transition-colors duration-500" style={{ color: !isClean ? '#965F1C' : '#8A7A63' }}>
                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg> 
                    SIN LIMPIEZA
                  </div>
-                 <div className="text-xl font-black transition-colors duration-500" style={{ color: !isClean ? '#991b1b' : '#0f172a' }}>
+                 <div className="text-xl font-black transition-colors duration-500" style={{ color: !isClean ? '#965F1C' : '#1C3A28' }}>
                    {isClean ? '0' : '1'}
                  </div>
               </div>
 
               {/* Urgencias */}
-              <div className="p-2 rounded-xs border shadow-sm" style={{ borderColor: '#fca5a5', background: '#fef2f2' }}>
-                 <div className="text-[9px] font-bold flex items-center gap-1 mb-0.5 tracking-wide" style={{ color: '#b91c1c' }}>
+              <div className="p-2 rounded-xs border shadow-sm" style={{ borderColor: '#C2604D', background: '#FBF1EE' }}>
+                 <div className="text-[9px] font-bold flex items-center gap-1 mb-0.5 tracking-wide" style={{ color: '#C2604D' }}>
                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg> 
                    URGENCIAS
                  </div>
-                 <div className="text-xl font-black" style={{ color: '#ef4444' }}>
+                 <div className="text-xl font-black" style={{ color: '#C2604D' }}>
                    0
                  </div>
               </div>
@@ -151,61 +151,61 @@ export function InteractiveRooms() {
           <div className="p-3 grid grid-cols-2 gap-3 flex-1 relative">
             
             {/* Room 1 (Occupied) */}
-            <div className="rounded-xs border p-3 flex flex-col gap-1.5 shadow-sm bg-white" style={{ borderColor: '#fef08a', background: '#fefce8' }}>
+            <div className="rounded-xs border p-3 flex flex-col gap-1.5 shadow-sm bg-white" style={{ borderColor: '#E5A63F', background: '#FDF6EC' }}>
               <div className="flex justify-between items-center">
-                <span className="text-sm font-bold" style={{ color: '#a16207' }}>Cabaña Los Robles</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d97706" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                <span className="text-sm font-bold" style={{ color: '#965F1C' }}>Cabaña Los Robles</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D99A2B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
               </div>
-              <div className="text-xs font-medium" style={{ color: '#854d0e' }}>Ocupada por Familia Pérez</div>
-              <div className="mt-auto pt-2 border-t flex" style={{ borderColor: '#fef08a' }}>
-                <div className="w-full p-1.5 rounded-xs border text-xs" style={{ borderColor: '#e2e8f0', background: '#f8fafc', color: '#94a3b8' }}>Ocupada</div>
+              <div className="text-xs font-medium" style={{ color: '#7A4C1D' }}>Ocupada por Familia Pérez</div>
+              <div className="mt-auto pt-2 border-t flex" style={{ borderColor: '#F5D69F' }}>
+                <div className="w-full p-1.5 rounded-xs border text-xs" style={{ borderColor: '#E5DCCB', background: '#FAF6EE', color: '#8A7A63' }}>Ocupada</div>
               </div>
             </div>
 
             {/* Room 2 (Clean) */}
-            <div className="rounded-xs border p-3 flex flex-col gap-1.5 shadow-sm bg-white" style={{ borderColor: '#a7f3d0', background: '#f0fdf4' }}>
+            <div className="rounded-xs border p-3 flex flex-col gap-1.5 shadow-sm bg-white" style={{ borderColor: '#A2C2A4', background: '#F3F7F2' }}>
               <div className="flex justify-between items-center">
                 <div className="flex items-center gap-1.5">
-                  <span className="text-sm font-bold" style={{ color: '#047857' }}>Cabaña Los Pinos</span>
-                  <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#d1fae5', color: '#047857' }}>Lista</span>
+                  <span className="text-sm font-bold" style={{ color: '#33603F' }}>Cabaña Los Pinos</span>
+                  <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#C9DCC9', color: '#264A31' }}>Lista</span>
                 </div>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#33603F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
               </div>
-              <div className="text-xs font-medium" style={{ color: '#065f46' }}>Disponible</div>
-              <div className="mt-auto pt-2 border-t flex" style={{ borderColor: '#a7f3d0' }}>
-                <div className="w-full p-1.5 rounded-xs border text-xs" style={{ borderColor: '#e2e8f0', background: '#f8fafc', color: '#94a3b8' }}>Limpia y Lista</div>
+              <div className="text-xs font-medium" style={{ color: '#264A31' }}>Disponible</div>
+              <div className="mt-auto pt-2 border-t flex" style={{ borderColor: '#C9DCC9' }}>
+                <div className="w-full p-1.5 rounded-xs border text-xs" style={{ borderColor: '#E5DCCB', background: '#FAF6EE', color: '#8A7A63' }}>Limpia y Lista</div>
               </div>
             </div>
 
             {/* Room 3 (Interactive Target) */}
             <div className="rounded-xs border p-3 flex flex-col gap-1.5 shadow-sm transition-colors duration-500 relative bg-white" style={{ 
-                borderColor: isClean ? '#a7f3d0' : '#fed7aa', 
-                background: isClean ? '#f0fdf4' : '#fff7ed' 
+                borderColor: isClean ? '#A2C2A4' : '#E5A63F', 
+                background: isClean ? '#F3F7F2' : '#FDF6EC' 
               }}>
               <div className="flex justify-between items-center">
                 <div className="flex items-center gap-1.5">
-                  <span className="text-sm font-bold transition-colors duration-500" style={{ color: isClean ? '#047857' : '#9a3412' }}>Cabaña Araucarias</span>
+                  <span className="text-sm font-bold transition-colors duration-500" style={{ color: isClean ? '#33603F' : '#965F1C' }}>Cabaña Araucarias</span>
                   {isClean ? (
-                    <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#d1fae5', color: '#047857' }}>Lista</span>
+                    <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#C9DCC9', color: '#264A31' }}>Lista</span>
                   ) : (
-                    <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#ffedd5', color: '#9a3412' }}>Sin Limpieza</span>
+                    <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#F5D69F', color: '#7A4C1D' }}>Sin Limpieza</span>
                   )}
                 </div>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#33603F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
               </div>
-              <div className="text-xs font-medium transition-colors duration-500" style={{ color: isClean ? '#065f46' : '#7c2d12' }}>Disponible</div>
+              <div className="text-xs font-medium transition-colors duration-500" style={{ color: isClean ? '#264A31' : '#7A4C1D' }}>Disponible</div>
               
-              <div className="mt-auto pt-2 border-t flex transition-colors duration-500 relative" style={{ borderColor: isClean ? '#a7f3d0' : '#fed7aa' }}>
+              <div className="mt-auto pt-2 border-t flex transition-colors duration-500 relative" style={{ borderColor: isClean ? '#C9DCC9' : '#F5D69F' }}>
                 <div className="w-full relative">
                   
                   {/* Dropdown Menu Overlay (Opens Upwards!) */}
-                  <div className={`absolute bottom-full left-0 w-full mb-1 bg-white border border-slate-200 shadow-xl rounded-xs z-20 overflow-hidden transition-all duration-200 origin-bottom ${isDropdownOpen ? 'opacity-100 scale-y-100' : 'opacity-0 scale-y-0 pointer-events-none'}`}>
-                    <div className="p-2 text-xs font-bold bg-emerald-50 text-emerald-700 cursor-pointer">Limpia y Lista</div>
-                    <div className="p-2 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer border-t border-slate-100">Limpieza Pendiente</div>
-                    <div className="p-2 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer border-t border-slate-100">En Mantenimiento</div>
+                  <div className={`absolute bottom-full left-0 w-full mb-1 bg-white border border-stone-200 shadow-xl rounded-xs z-20 overflow-hidden transition-all duration-200 origin-bottom ${isDropdownOpen ? 'opacity-100 scale-y-100' : 'opacity-0 scale-y-0 pointer-events-none'}`}>
+                    <div className="p-2 text-xs font-bold bg-accent-50 text-accent-700 cursor-pointer">Limpia y Lista</div>
+                    <div className="p-2 text-xs font-medium text-stone-700 hover:bg-stone-50 cursor-pointer border-t border-stone-100">Limpieza Pendiente</div>
+                    <div className="p-2 text-xs font-medium text-stone-700 hover:bg-stone-50 cursor-pointer border-t border-stone-100">En Mantenimiento</div>
                   </div>
 
-                  <div className="w-full p-1.5 rounded-xs border bg-white flex justify-between items-center text-xs cursor-pointer shadow-sm transition-all" style={{ borderColor: '#e2e8f0', color: '#0f172a' }}>
+                  <div className="w-full p-1.5 rounded-xs border bg-white flex justify-between items-center text-xs cursor-pointer shadow-sm transition-all" style={{ borderColor: '#E5DCCB', color: '#1C3A28' }}>
                     {isClean ? 'Limpia y Lista' : 'Limpieza Pendiente'}
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={`transition-transform ${isDropdownOpen ? 'rotate-180' : ''}`}><polyline points="6 9 12 15 18 9"/></svg>
                   </div>
@@ -215,17 +215,17 @@ export function InteractiveRooms() {
             </div>
 
             {/* Room 4 (Clean) */}
-            <div className="rounded-xs border p-3 flex flex-col gap-1.5 shadow-sm bg-white" style={{ borderColor: '#a7f3d0', background: '#f0fdf4' }}>
+            <div className="rounded-xs border p-3 flex flex-col gap-1.5 shadow-sm bg-white" style={{ borderColor: '#A2C2A4', background: '#F3F7F2' }}>
               <div className="flex justify-between items-center">
                 <div className="flex items-center gap-1.5">
-                  <span className="text-sm font-bold" style={{ color: '#047857' }}>Glamping Domo 1</span>
-                  <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#d1fae5', color: '#047857' }}>Lista</span>
+                  <span className="text-sm font-bold" style={{ color: '#33603F' }}>Glamping Domo 1</span>
+                  <span className="px-1.5 py-0.5 text-[9px] font-bold flex items-center gap-1" style={{ background: '#C9DCC9', color: '#264A31' }}>Lista</span>
                 </div>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#33603F" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
               </div>
-              <div className="text-xs font-medium" style={{ color: '#065f46' }}>Disponible</div>
-              <div className="mt-auto pt-2 border-t flex" style={{ borderColor: '#a7f3d0' }}>
-                <div className="w-full p-1.5 rounded-xs border text-xs" style={{ borderColor: '#e2e8f0', background: '#f8fafc', color: '#94a3b8' }}>Limpia y Lista</div>
+              <div className="text-xs font-medium" style={{ color: '#264A31' }}>Disponible</div>
+              <div className="mt-auto pt-2 border-t flex" style={{ borderColor: '#C9DCC9' }}>
+                <div className="w-full p-1.5 rounded-xs border text-xs" style={{ borderColor: '#E5DCCB', background: '#FAF6EE', color: '#8A7A63' }}>Limpia y Lista</div>
               </div>
             </div>
             
@@ -257,7 +257,7 @@ export function InteractiveRooms() {
            {/* Subtle decorative overlay for the video to explain the action */}
            <div className="absolute top-8 left-0 right-0 flex justify-center z-10 transition-opacity duration-1000" style={{ opacity: showVideo && t > 5500 ? 1 : 0 }}>
              <div className="bg-white/10 backdrop-blur-md px-6 py-2 border border-white/20 text-white font-medium text-sm shadow-2xl flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span className="w-2 h-2 rounded-full bg-accent-400 animate-pulse"></span>
                 Notificación instantánea a tu equipo
              </div>
            </div>

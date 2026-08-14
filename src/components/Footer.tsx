@@ -5,7 +5,7 @@ import { CurrentYear } from "./CurrentYear";
 
 export function Footer() {
   return (
-    <footer className="bg-primary-950 pt-20 overflow-hidden text-primary-100">
+    <footer className="bg-primary-950 pt-20 pb-16 md:pb-20 overflow-hidden text-primary-100">
       <div className="container mx-auto px-4 md:px-6 max-w-[1200px]">
         {/* Masthead editorial */}
         <div className="max-w-3xl">
@@ -38,11 +38,11 @@ export function Footer() {
               La plataforma integral para gestionar cabañas, hoteles y todo tipo de recintos vacacionales. Simplifica tu operación diaria y aumenta tus reservas.
             </p>
             <a
-              href="mailto:hola@agendio.cl"
+              href="mailto:contacto@agendio.cl"
               className="inline-flex items-center gap-2 text-sm text-primary-200 hover:text-accent-300 transition-colors"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-accent-500" aria-hidden="true" />
-              hola@agendio.cl
+              contacto@agendio.cl
             </a>
           </div>
 
@@ -96,7 +96,7 @@ export function Footer() {
         </div>
 
         {/* Barra inferior */}
-        <div className="border-t border-primary-800 mt-14 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="border-t border-primary-800 mt-14 pt-8 pb-4 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-primary-300">
             © <CurrentYear /> Agendio. Todos los derechos reservados.
           </p>
@@ -104,24 +104,6 @@ export function Footer() {
             La calma de operar bien.
           </p>
         </div>
-      </div>
-
-      {/* Wordmark gigante de cierre */}
-      <div className="relative mt-14 overflow-hidden select-none" aria-hidden="true">
-        <p
-          className="whitespace-nowrap text-center"
-          style={{
-            fontFamily: '"mooxy", sans-serif',
-            fontSize: "clamp(4.5rem, 20vw, 15rem)",
-            lineHeight: 0.7,
-            letterSpacing: "0.06em",
-            color: "transparent",
-            WebkitTextStroke: "1px rgba(251,247,240,0.14)",
-            transform: "translateY(0.18em)",
-          }}
-        >
-          agendio
-        </p>
       </div>
     </footer>
   );

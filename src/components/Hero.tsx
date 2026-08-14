@@ -83,7 +83,7 @@ export function Hero() {
 
           {/* Firma — mockup de reserva online en vivo */}
           <div className="w-full lg:w-[38%] relative z-30 animate-hero-fg lg:pl-2" style={{ animationDelay: '0.5s' }}>
-            <div className="relative animate-float">
+            <div className="relative">
               {/* Resplandor ámbar */}
               <div className="absolute -inset-5 rounded-[2rem] bg-accent-500/25 blur-2xl pointer-events-none" aria-hidden="true" />
 
@@ -93,18 +93,11 @@ export function Hero() {
                   <div className="w-3 h-3 rounded-full bg-red-400/80" />
                   <div className="w-3 h-3 rounded-full bg-amber-400/80" />
                   <div className="w-3 h-3 rounded-full bg-emerald-400/80" />
-                  <div className="ml-3 flex-1 max-w-[190px] rounded-full bg-white/10 text-white/60 text-xs px-3 py-1 truncate">mi-cabana.agendio.com</div>
+                  <div className="ml-3 flex-1 max-w-[190px] rounded-full bg-white/10 text-white/60 text-xs px-3 py-1 truncate">reserva.agendio.cl/tu-recinto</div>
                 </div>
                 <div className="relative aspect-[4/3] w-full bg-primary-950 overflow-hidden">
                   <InteractivePublicBooking />
                 </div>
-              </div>
-
-              {/* Insignia flotante */}
-              <div className="absolute left-1/2 -translate-x-1/2 -bottom-4 bg-accent-500 text-primary-950 font-bold text-sm px-4 py-2 rounded-xs shadow-lg shadow-accent-500/40 z-[60] whitespace-nowrap">
-                <span className="animate-typewriter animate-caret" style={{ animationDelay: '1.4s' }}>
-                  Disponibilidad en vivo
-                </span>
               </div>
             </div>
           </div>
@@ -114,7 +107,7 @@ export function Hero() {
       {/* Flecha para bajar a la siguiente sección */}
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-40 animate-hero-fg" style={{ animationDelay: '0.8s' }}>
         <a
-          href="#showcase-0"
+          href="#problema"
           className="text-stone-300 hover:text-white transition-colors block p-2"
           aria-label="Ir a la siguiente sección"
         >

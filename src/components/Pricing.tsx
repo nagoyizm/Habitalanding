@@ -1,4 +1,5 @@
-import { Check } from "lucide-react";
+import { Check, ArrowRight } from "lucide-react";
+import Link from "next/link";
 import { AnimatedSection } from "./ui/AnimatedSection";
 
 export function Pricing() {
@@ -52,24 +53,24 @@ export function Pricing() {
   ];
 
   return (
-    <section id="pricing" className="scroll-mt-0 min-h-[100svh] flex flex-col justify-center py-10 md:py-16 bg-[#F5EFE4]">
+    <section id="pricing" className="scroll-mt-16 min-h-[calc(100svh-4rem)] flex flex-col justify-center py-10 md:py-16 bg-[#F5EFE4]">
       <div className="container mx-auto px-4 md:px-6 max-w-[1200px]">
-        <AnimatedSection className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-950 mb-4">
+        <AnimatedSection className="text-center max-w-3xl mx-auto mb-6 md:mb-8">
+          <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary-950 mb-3">
             Planes diseñados para tu crecimiento
           </h2>
           <p className="text-base md:text-lg text-stone-600">
-            Comienza gratis o elige el plan que mejor se adapte al tamaño de tu alojamiento. Sin contratos engañosos.
+            Elige el plan que mejor se adapte al tamaño de tu alojamiento. Sin contratos engañosos: cotiza y ajustamos la propuesta a tu operación.
           </p>
         </AnimatedSection>
 
         {/* Fila 1: Plan Web Horizontal */}
-        <AnimatedSection delay={0} className="max-w-6xl mx-auto mb-6">
+        <AnimatedSection delay={0} className="max-w-6xl mx-auto mb-5">
           <WebPlanCard plan={plans[3]} />
         </AnimatedSection>
 
         {/* Fila 2: Planes Principales */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-6xl mx-auto items-stretch">
           <AnimatedSection delay={150} className="h-full">
             <PlanCard plan={plans[0]} />
           </AnimatedSection>
@@ -81,6 +82,19 @@ export function Pricing() {
           <AnimatedSection delay={450} className="h-full">
             <PlanCard plan={plans[2]} />
           </AnimatedSection>
+        </div>
+
+        {/* Flecha a la siguiente sección */}
+        <div className="flex justify-center mt-6">
+          <a
+            href="#cotizar"
+            className="text-stone-400 hover:text-accent-600 transition-colors block p-2"
+            aria-label="Ir a la siguiente sección"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="animate-float hover:scale-110 transition-transform">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </a>
         </div>
 
       </div>
@@ -98,7 +112,7 @@ interface PlanItem {
 function PlanCard({ plan }: { plan: PlanItem }) {
   return (
     <div 
-      className={`relative flex flex-col rounded-xs h-full transition-transform duration-300 hover:shadow-lg p-6 ${
+      className={`relative flex flex-col rounded-xs h-full transition-transform duration-300 hover:shadow-lg p-5 ${
         plan.highlighted 
           ? 'bg-primary-50 text-primary-950 shadow-xl shadow-primary-800/10 border-2 border-primary-700' 
           : 'bg-white border border-stone-200'
@@ -110,16 +124,16 @@ function PlanCard({ plan }: { plan: PlanItem }) {
         </div>
       )}
       
-      <div className="mb-6">
+      <div className="mb-4">
         <h3 className="font-heading font-bold mb-1 text-primary-950 text-xl">
           {plan.name}
         </h3>
-        <p className="text-stone-600 leading-snug text-sm h-10">
+        <p className="text-stone-600 leading-snug text-sm h-8">
           {plan.description}
         </p>
       </div>
       
-      <ul className="flex-1 space-y-3 mb-6 mt-4">
+      <ul className="flex-1 space-y-2.5 mb-4 mt-3">
         {plan.features.map((feature: string) => (
           <li key={feature} className="flex items-start gap-2">
             <Check className={`w-3.5 h-3.5 shrink-0 mt-0.5 ${plan.highlighted ? 'text-accent-600' : 'text-primary-600'}`} />
@@ -129,13 +143,25 @@ function PlanCard({ plan }: { plan: PlanItem }) {
           </li>
         ))}
       </ul>
+
+      <Link
+        href="#cotizar"
+        className={`inline-flex items-center justify-center gap-2 w-full font-bold px-5 py-2.5 rounded-xs transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-2 ${
+          plan.highlighted
+            ? 'bg-accent-500 hover:bg-accent-400 text-primary-950 shadow-md shadow-accent-500/30'
+            : 'bg-primary-800 hover:bg-primary-900 text-white border border-primary-900'
+        }`}
+      >
+        Cotizar {plan.name}
+        <ArrowRight className="w-4 h-4" />
+      </Link>
     </div>
   );
 }
 
 function WebPlanCard({ plan }: { plan: PlanItem }) {
   return (
-    <div className="relative flex flex-col md:flex-row items-center justify-between p-4 md:p-6 rounded-xs bg-white border border-stone-200 transition-transform duration-300 hover:shadow-lg gap-4 md:gap-8">
+    <div className="relative flex flex-col md:flex-row items-center justify-between p-3 md:p-5 rounded-xs bg-white border border-stone-200 transition-transform duration-300 hover:shadow-lg gap-4 md:gap-8">
       
       {/* Info y Precio */}
       <div className="flex-1 min-w-0">
@@ -161,6 +187,14 @@ function WebPlanCard({ plan }: { plan: PlanItem }) {
         </ul>
       </div>
 
+      {/* CTA */}
+      <Link
+        href="#cotizar"
+        className="inline-flex items-center justify-center gap-2 shrink-0 bg-primary-800 hover:bg-primary-900 text-white font-bold px-6 py-3 rounded-xs border border-primary-900 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-2"
+      >
+        Cotizar este plan
+        <ArrowRight className="w-4 h-4" />
+      </Link>
     </div>
   );
 }

@@ -9,14 +9,14 @@ import { ScaledAnimation } from "./ui/ScaledAnimation";
 export function Showcase() {
   const sections = [
     {
-      label: "Reservas online",
+      label: "Tu propio Booking",
       title: "Reservas Online 24/7",
       description: "Cada recinto tiene su propia página pública con las tarifas, fotos y disponibilidad en vivo de sus alojamientos. Tus clientes cotizan y reservan solos, sin llamadas ni mensajes pendientes: tú no pierdes reservas aunque estés durmiendo, ocupado o fuera atendiendo a otros huéspedes. La reserva llega directo a tu panel y se confirma automáticamente.",
       component: <ScaledAnimation><InteractivePublicBooking /></ScaledAnimation>,
       reversed: true,
       benefits: [
-        "Página pública propia para tu recinto",
-        "Disponibilidad en vivo y cotización automática"
+        "Ganas más reservas de noche y fines de semana, sin contestar mensajes",
+        "El huésped ve disponibilidad real con la tarifa de hoy, nunca se frustra"
       ]
     },
     {
@@ -28,8 +28,8 @@ export function Showcase() {
       alt: "Interfaz del calendario",
       reversed: false,
       benefits: [
-        "Reasigna estadías arrastrando y soltando",
-        "Bloqueo automático para evitar reservas dobles"
+        "Mueve una estadía en segundos, sin cruzar datos ni hojas",
+        "El sistema bloquea la fecha sola: cero reservas dobles"
       ]
     },
     {
@@ -39,19 +39,19 @@ export function Showcase() {
       component: <ScaledAnimation><InteractiveFinances /></ScaledAnimation>,
       reversed: true,
       benefits: [
-        "Métricas de ocupación y RevPAR automáticas",
-        "Seguimiento visual de ingresos por periodos"
+        "Sabes cuánto ganaste ayer, esta semana y este semestre de un vistazo",
+        "Detectas tus días más débiles para promocionarlos y subir ocupación"
       ]
     },
     {
-      label: "Limpieza",
-      title: "Gestión de Limpieza",
+      label: "equipos",
+      title: "Gestión de labores",
       description: "Mantén a tu equipo de limpieza sincronizado y tus habitaciones siempre listas. Identifica rápidamente qué cabañas necesitan aseo, marca prioridades y actualiza el estado en tiempo real. Un flujo de trabajo fluido que garantiza la mejor experiencia para tus huéspedes.",
       component: <ScaledAnimation><InteractiveRooms /></ScaledAnimation>,
       reversed: false,
       benefits: [
-        "Actualización de estados en tiempo real",
-        "Notificaciones instantáneas para tu equipo de aseo"
+        "Tu equipo de aseo sabe al instante qué cabaña limpiar, sin llamadas",
+        "El huésped siempre llega a una cabaña pronta: cero esperas en recepción"
       ]
     }
   ];
@@ -59,42 +59,45 @@ export function Showcase() {
   return (
     <section className="py-24 md:py-32 bg-[#FBF7F0] overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 max-w-[1200px]">
-        {/* Cabecera editorial */}
-        <AnimatedSection className="max-w-2xl mx-auto text-center mb-24">
-          <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.3em] text-accent-600 mb-4">
-            El producto en acción
-          </p>
-          <h2 className="font-heading text-[clamp(2.5rem,6vw,5.5rem)] font-bold text-primary-950 leading-[1.08] text-balance tracking-[-0.02em]">
-            Cada pieza de tu operación,{" "}
-            <span className="relative inline-block text-accent-600">
-              en su lugar.
-              <span className="absolute -bottom-1 left-0 w-full h-[0.12em] bg-accent-400/40 -z-10" aria-hidden="true" />
-            </span>
-          </h2>
-        </AnimatedSection>
+        <div className="space-y-16">
+        {sections.map((section, idx) => (
+          <div key={section.title} id={`showcase-${idx}`} className="scroll-mt-16 min-h-[calc(100svh-4rem)] flex flex-col items-center justify-center gap-6 lg:gap-8 w-full">
+            {idx === 0 && (
+              <AnimatedSection className="max-w-2xl mx-auto text-center">
+                <p className="inline-flex items-center justify-center gap-3 text-accent-600 font-semibold tracking-[0.25em] uppercase text-xs md:text-sm mb-3">
+                  <span className="w-8 h-px bg-accent-500" aria-hidden="true" />
+                  El producto en acción
+                  <span className="w-8 h-px bg-accent-500" aria-hidden="true" />
+                </p>
+                <h2 className="font-heading text-[clamp(1.75rem,4vw,3rem)] font-bold text-primary-950 leading-[1.08] text-balance tracking-[-0.02em]">
+                  Cada pieza de tu operación,{" "}
+                  <span className="relative inline-block text-accent-600">
+                    en su lugar.
+                    <span className="absolute -bottom-1 left-0 w-full h-[0.12em] bg-accent-400/40 -z-10" aria-hidden="true" />
+                  </span>
+                </h2>
+              </AnimatedSection>
+            )}
 
-        <div className="space-y-32">
-          {sections.map((section, idx) => (
-            <div key={section.title} id={`showcase-${idx}`} className="scroll-mt-0 min-h-[100svh] flex flex-col items-center justify-center gap-12 lg:gap-16 w-full">
-              <div className={`w-full flex flex-col gap-12 lg:gap-20 items-center ${section.reversed ? 'lg:flex-row-reverse' : 'lg:flex-row'}`}>
+            <div className={`w-full flex flex-col gap-8 lg:gap-12 items-center ${section.reversed ? 'lg:flex-row-reverse' : 'lg:flex-row'}`}>
 
               {/* Texto */}
               <AnimatedSection className="flex-1 space-y-6" delay={100}>
                 <div className="flex items-baseline gap-4">
-                  <span className="font-heading text-4xl md:text-5xl font-bold text-accent-500/25" aria-hidden="true">
+                  <span className="font-heading text-3xl md:text-4xl font-bold text-accent-500/25" aria-hidden="true">
                     0{idx + 1}
                   </span>
                   <span className="text-xs md:text-sm font-semibold uppercase tracking-[0.25em] text-accent-600">
                     {section.label}
                   </span>
                 </div>
-                <h2 className="font-heading text-3xl md:text-5xl font-bold text-primary-950 leading-[1.1] text-balance">
+                <h2 className="font-heading text-2xl md:text-4xl font-bold text-primary-950 leading-[1.1] text-balance">
                   {section.title}
                 </h2>
-                <p className="text-lg md:text-xl text-stone-600 leading-relaxed max-w-xl">
+                <p className="text-base md:text-lg text-stone-600 leading-relaxed max-w-xl">
                   {section.description}
                 </p>
-                <ul className="space-y-4 pt-4">
+                <ul className="space-y-3 pt-3">
                   {section.benefits.map((benefit, i) => (
                     <li key={i} className="flex items-center gap-3 text-stone-700 font-medium">
                       <div className="flex items-center justify-center w-6 h-6 rounded-full bg-accent-100 text-accent-700 shrink-0">
@@ -130,7 +133,7 @@ export function Showcase() {
 
               {/* Flecha hacia abajo */}
               <a 
-                href={idx < sections.length - 1 ? `#showcase-${idx + 1}` : `#features`}
+                href={idx < sections.length - 1 ? `#showcase-${idx + 1}` : `#workflow`}
                 className="mt-4 text-stone-300 hover:text-primary-500 transition-colors block p-2"
                 aria-label="Ir a la siguiente sección"
               >

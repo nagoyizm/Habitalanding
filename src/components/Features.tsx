@@ -51,7 +51,7 @@ export function Features() {
     "group relative flex flex-col gap-5 p-7 rounded-xs bg-white border border-stone-200/80 shadow-[0_1px_2px_rgba(20,43,30,0.04)] hover:border-primary-300 hover:shadow-[0_10px_28px_rgba(20,43,30,0.08)] transition-all duration-300";
 
   return (
-    <section id="features" className="scroll-mt-16 md:scroll-mt-20 min-h-[calc(100vh-5rem)] flex flex-col justify-center py-20 relative overflow-hidden bg-gradient-to-br from-primary-50 via-[#FBF7F0] to-primary-100">
+    <section id="features" className="scroll-mt-16 py-16 md:py-20 relative overflow-hidden bg-gradient-to-br from-primary-50 via-[#FBF7F0] to-primary-100">
       {/* Elementos decorativos */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0 pointer-events-none">
         <div className="absolute -top-[10%] -left-[5%] w-[40%] h-[40%] rounded-full bg-primary-200/40 blur-[100px]" />

@@ -61,6 +61,10 @@ export function InteractivePublicBooking() {
   const hasDeparture = t >= 7000;
   const showForm = t >= 7000 && t < 9800;
 
+  // ── Pasos del proceso ────────────────────────────────────
+  const STEPS = ["Elige", "Cotiza", "Reserva"];
+  const activeStep = isInitial ? 0 : isSelected ? 1 : 2;
+
   // ── Cursor ──────────────────────────────────────────────
   let mouseX = 80;
   let mouseY = 80;
@@ -148,7 +152,7 @@ export function InteractivePublicBooking() {
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
           </div>
           <div className="min-w-0">
-            <div className="text-[11px] font-bold truncate" style={{ color: '#ffffff' }}>Cabañas La Campiña</div>
+            <div className="text-[11px] font-bold truncate" style={{ color: '#ffffff' }}>TU RECINTO</div>
             <div className="text-[8px] font-semibold truncate" style={{ color: 'rgba(255,255,255,0.55)' }}>• Reservas &amp; Cotización Directa</div>
           </div>
         </div>
@@ -158,7 +162,7 @@ export function InteractivePublicBooking() {
       </div>
 
       {/* ── VISTA INICIAL: Tarjetas centradas ──────────────── */}
-      <div className="absolute inset-0 transition-all duration-500 z-10" style={{ top: 48, opacity: isInitial ? 1 : 0, transform: isInitial ? 'translateY(0) scale(1)' : 'translateY(20px) scale(0.96)', pointerEvents: 'none' }}>
+      <div className="absolute inset-0 transition-all duration-500 z-10" style={{ top: 48, bottom: 40, opacity: isInitial ? 1 : 0, transform: isInitial ? 'translateY(0) scale(1)' : 'translateY(20px) scale(0.96)', pointerEvents: 'none' }}>
         <div className="text-center mt-5 mb-1">
           <div className="text-[15px] font-extrabold" style={{ color: '#ffffff' }}>Cotiza y Reserva tu Estancia</div>
           <div className="text-[9px] font-semibold mt-0.5" style={{ color: 'rgba(255,255,255,0.6)' }}>Selecciona una opción para ver la disponibilidad en vivo</div>
@@ -216,18 +220,10 @@ export function InteractivePublicBooking() {
             </div>
           </div>
         </div>
-
-        {/* Badge inferior */}
-        <div className="flex justify-center mt-3">
-          <div className="flex items-center gap-1.5 px-3 py-1.5 text-[8px] font-bold" style={{ background: 'rgba(52,211,153,0.1)', border: '1px solid rgba(52,211,153,0.25)', color: '#6ee7b7' }}>
-            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
-            Disponibilidad en tiempo real
-          </div>
-        </div>
       </div>
 
       {/* ── VISTA SELECCIONADA: sidebar + calendario + form ── */}
-      <div className="absolute inset-x-0 bottom-0 top-12 transition-all duration-500 z-10" style={{ opacity: isSelected ? 1 : 0, transform: isSelected ? 'translateX(0)' : 'translateX(30px)', pointerEvents: 'none' }}>
+      <div className="absolute inset-x-0 bottom-9 top-12 transition-all duration-500 z-10" style={{ opacity: isSelected ? 1 : 0, transform: isSelected ? 'translateX(0)' : 'translateX(30px)', pointerEvents: 'none' }}>
         <div className="flex gap-3 p-3 h-full">
 
           {/* Sidebar: tarjeta seleccionada + colapsadas */}
@@ -351,28 +347,58 @@ export function InteractivePublicBooking() {
       </div>
 
       {/* ── CONFIRMACIÓN ───────────────────────────────────── */}
-      <div className="absolute inset-x-0 bottom-0 top-12 z-20 flex items-center justify-center p-4 transition-all duration-500" style={{ opacity: isConfirm ? 1 : 0, transform: isConfirm ? 'scale(1)' : 'scale(0.94)', pointerEvents: 'none' }}>
-        <div className="w-full max-w-[340px] rounded-xs p-4 text-center" style={{ background: 'rgba(13,30,21,0.92)', border: '1px solid rgba(52,211,153,0.35)', boxShadow: '0 20px 50px rgba(0,0,0,0.5)' }}>
-          <div className="mx-auto w-10 h-10 rounded-full flex items-center justify-center mb-2" style={{ background: 'rgba(52,211,153,0.15)' }}>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      <div className="absolute inset-x-0 bottom-9 top-12 z-20 flex items-center justify-center px-4 transition-all duration-500" style={{ opacity: isConfirm ? 1 : 0, transform: isConfirm ? 'scale(1)' : 'scale(0.94)', pointerEvents: 'none' }}>
+        <div className="w-full max-w-[320px] rounded-xs p-3 text-center" style={{ background: 'rgba(13,30,21,0.92)', border: '1px solid rgba(52,211,153,0.35)', boxShadow: '0 20px 50px rgba(0,0,0,0.5)' }}>
+          <div className="mx-auto w-8 h-8 rounded-full flex items-center justify-center mb-1.5" style={{ background: 'rgba(52,211,153,0.15)' }}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
           </div>
-          <div className="text-[13px] font-extrabold" style={{ color: '#ffffff' }}>¡Tu Reserva ha sido Registrada!</div>
-          <div className="mt-1 text-[9px] font-semibold" style={{ color: 'rgba(255,255,255,0.6)' }}>Cabaña Familiar · 15 al 18 oct · 3 noches</div>
+          <div className="text-[12px] font-extrabold leading-tight" style={{ color: '#ffffff' }}>¡Tu Reserva ha sido Registrada!</div>
+          <div className="mt-0.5 text-[8px] font-semibold" style={{ color: 'rgba(255,255,255,0.6)' }}>Cabaña Familiar · 15 al 18 oct · 3 noches</div>
 
-          <div className="inline-flex items-center gap-1.5 mt-2 px-3 py-1 text-[9px] font-extrabold" style={{ background: '#34d399', color: '#05140b' }}>
+          <div className="inline-flex items-center gap-1.5 mt-1.5 px-2.5 py-0.5 text-[8px] font-extrabold" style={{ background: '#34d399', color: '#05140b' }}>
             Reserva N° #1042
           </div>
 
-          <div className="mt-2.5 rounded-xs px-3 py-2 text-left" style={{ background: 'rgba(0,0,0,0.25)', border: '1px solid rgba(255,255,255,0.12)' }}>
-            <div className="flex justify-between text-[8px] font-semibold mb-1"><span style={{ color: 'rgba(255,255,255,0.55)' }}>Huésped</span><span style={{ color: 'rgba(255,255,255,0.85)' }}>Juan Pérez</span></div>
-            <div className="flex justify-between text-[8px] font-semibold mb-1"><span style={{ color: 'rgba(255,255,255,0.55)' }}>Total estadía</span><span style={{ color: '#34d399', fontWeight: 800 }}>$195.000</span></div>
+          <div className="mt-2 rounded-xs px-2.5 py-1.5 text-left" style={{ background: 'rgba(0,0,0,0.25)', border: '1px solid rgba(255,255,255,0.12)' }}>
+            <div className="flex justify-between text-[8px] font-semibold mb-0.5"><span style={{ color: 'rgba(255,255,255,0.55)' }}>Huésped</span><span style={{ color: 'rgba(255,255,255,0.85)' }}>Juan Pérez</span></div>
+            <div className="flex justify-between text-[8px] font-semibold mb-0.5"><span style={{ color: 'rgba(255,255,255,0.55)' }}>Total estadía</span><span style={{ color: '#34d399', fontWeight: 800 }}>$195.000</span></div>
             <div className="flex justify-between text-[8px] font-semibold"><span style={{ color: 'rgba(255,255,255,0.55)' }}>Confirmación</span><span style={{ color: '#6ee7b7' }}>WhatsApp enviado</span></div>
           </div>
 
-          <div className="w-full mt-2.5 py-1.5 rounded-xs text-[9px] font-bold flex items-center justify-center gap-1.5" style={{ background: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.16)', color: '#ffffff' }}>
-            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+          <div className="w-full mt-2 py-1 rounded-xs text-[8px] font-bold flex items-center justify-center gap-1.5" style={{ background: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.16)', color: '#ffffff' }}>
+            <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
             Copiar Resumen de Reserva
           </div>
+        </div>
+      </div>
+
+      {/* ── Pasos del proceso (timeline con etiquetas) ─────── */}
+      <div className="absolute inset-x-2 bottom-1.5 z-40">
+        {/* Etiquetas de los pasos */}
+        <div className="flex items-center justify-between px-1">
+          {STEPS.map((label, i) => {
+            const isActive = i === activeStep;
+            const isReached = i < activeStep;
+            return (
+              <span
+                key={label}
+                className="text-[10px] font-extrabold uppercase tracking-wide transition-all duration-300"
+                style={{
+                  color: isActive ? '#EEBE6C' : isReached ? 'rgba(255,255,255,0.55)' : 'rgba(255,255,255,0.3)',
+                  transform: isActive ? 'translateY(-2px)' : 'translateY(0)'
+                }}
+              >
+                {label}
+              </span>
+            );
+          })}
+        </div>
+        {/* Barra de progreso */}
+        <div className="mt-1 h-[4px] w-full rounded-full overflow-hidden" style={{ background: 'rgba(255,255,255,0.14)' }}>
+          <div
+            className="h-full rounded-full transition-all duration-700 ease-out"
+            style={{ width: `${(activeStep / (STEPS.length - 1)) * 100}%`, background: 'linear-gradient(90deg, #D99A2B, #EEBE6C)' }}
+          />
         </div>
       </div>
 
