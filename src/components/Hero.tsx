@@ -14,7 +14,6 @@ export function Hero() {
           alt="Cabaña interior"
           fill
           className="object-cover object-center opacity-80"
-          quality={100}
           unoptimized
           priority
         />

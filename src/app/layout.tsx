@@ -1,17 +1,11 @@
 import type { Metadata } from "next";
-import { Outfit, Spectral } from "next/font/google";
+import "@fontsource-variable/outfit";
+import "@fontsource/spectral/latin-400.css";
+import "@fontsource/spectral/latin-500.css";
+import "@fontsource/spectral/latin-600.css";
+import "@fontsource/spectral/latin-700.css";
+import "@fontsource/spectral/latin-800.css";
 import "./globals.css";
-
-const outfit = Outfit({
-  variable: "--font-outfit",
-  subsets: ["latin"],
-});
-
-const spectral = Spectral({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://agendio.cl"),
@@ -67,7 +61,7 @@ export default function RootLayout({
   return (
     <html lang="es" suppressHydrationWarning>
       <body
-        className={`${outfit.variable} ${spectral.variable} antialiased`}
+        className="antialiased"
         suppressHydrationWarning
       >
         {children}

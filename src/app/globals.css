@@ -36,8 +36,8 @@
   --ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
 }
 
-/* Las fuentes de next/font viven en el <body> (--font-outfit/--font-display);
-   `inline` las resuelve en las utilities en lugar de emitir vars en :root. */
+/* Las fuentes viven autocontenidas (@fontsource). Definimos las variables
+   que antes proveía next/font para que los estilos las resuelvan igual. */
 @theme inline {
   --font-sans: var(--font-outfit);
   --font-heading: var(--font-display);
@@ -46,6 +46,8 @@
 :root {
   --background: #FBF7F0;
   --foreground: #1C2B22;
+  --font-outfit: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Spectral", ui-serif, Georgia, serif;
 }
 
 html {
@@ -55,7 +57,7 @@ html {
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: var(--font-outfit), sans-serif;
+  font-family: var(--font-outfit);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

@@ -32,6 +32,12 @@ export function Header() {
 
         <nav className="hidden md:flex items-center gap-8">
           <Link
+            href="#workflow"
+            className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
+          >
+            Cómo funciona
+          </Link>
+          <Link
             href="#features"
             className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
           >
@@ -44,6 +50,12 @@ export function Header() {
             Planes
           </Link>
           <Link
+            href="#faq"
+            className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
+          >
+            Preguntas
+          </Link>
+          <Link
             href="#cotizar"
             className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
           >
@@ -51,7 +63,7 @@ export function Header() {
           </Link>
         </nav>
 
-        <div className="flex items-center">
+        <div className="flex items-center gap-3">
           <Link
             href="https://app.agendio.cl/login"
             className="bg-primary-800 hover:bg-primary-900 text-white text-sm font-semibold px-5 py-2.5 rounded-xs border border-primary-900 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-2"
