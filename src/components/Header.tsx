@@ -32,16 +32,16 @@ export function Header() {
 
         <nav className="hidden md:flex items-center gap-8">
           <Link
+            href="#showcase-0"
+            className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
+          >
+            Características
+          </Link>
+          <Link
             href="#workflow"
             className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
           >
             Cómo funciona
-          </Link>
-          <Link
-            href="#features"
-            className={`text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 ${link}`}
-          >
-            Características
           </Link>
           <Link
             href="#pricing"
