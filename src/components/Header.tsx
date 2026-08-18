@@ -14,6 +14,34 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      if (
+        e.defaultPrevented ||
+        e.button !== 0 ||
+        e.metaKey ||
+        e.ctrlKey ||
+        e.shiftKey ||
+        e.altKey
+      ) {
+        return;
+      }
+      const anchor = (e.target as Element).closest('a[href^="#"]');
+      if (!anchor) return;
+      const hash = anchor.getAttribute("href");
+      if (!hash || hash.length < 2) return;
+      const el = document.querySelector<HTMLElement>(hash);
+      if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: "smooth" });
+      if (window.location.hash !== hash) {
+        window.history.pushState(null, "", hash);
+      }
+    };
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, []);
+
   const bar =
     scrolled
       ? "bg-background/90 backdrop-blur-md border-b border-stone-200/80 shadow-[0_1px_0_rgba(20,43,30,0.03)]"
