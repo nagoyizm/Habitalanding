@@ -6,34 +6,34 @@ import { AnimatedSection } from "./ui/AnimatedSection";
 
 const FAQS = [
   {
-    question: "¿Necesito conocimientos técnicos para usar Agendio?",
+    question: "¿Necesito experiencia previa para usar Agendio?",
     answer:
       "No. Agendio está diseñado para personas que hoy operan con hojas de cálculo, WhatsApp y papel. El calendario es visual, se arrastra y suelta, y la configuración inicial es rápida. Si sabes usar un celular y un computador, sabes usar Agendio."
   },
   {
-    question: "¿Se sincroniza con Booking y Airbnb?",
-    answer:
-      "Sí. En el plan Enterprise conectamos tus calendarios de Booking y Airbnb para que toda tu disponibilidad esté en un solo lugar y evitar dobles ventas entre canales. Así no dejas de responder a clientes que llegan por esas plataformas."
-  },
-  {
     question: "¿Puedo gestionar más de un alojamiento?",
     answer:
-      "Sí. Desde una sola cuenta maestra puedes administrar varias cabañas, hostales o recintos. Cada propiedad conserva su propio calendario, huéspedes y reportes, pero tú los ves todos juntos en un solo panel."
+      "Sí. Desde una sola cuenta puedes administrar varias cabañas, hostales o recintos. Cada propiedad conserva su propio calendario, huéspedes y reportes, pero tú los ves todos juntos en un solo panel."
   },
   {
-    question: "¿Qué pasa con las reservas que ya tengo agendadas?",
+    question: "¿Pierdo las reservas y clientes que ya tengo?",
     answer:
-      "El calendario se puede poblar en minutos y la migración es acompañada: te ayudamos a cargar tus reservas actuales y a configurar tus habitaciones para que partas sin perder nada de lo que ya tienes."
+      "No pierdes nada. La migración es acompañada: te ayudamos a cargar tus reservas actuales y a configurar tus habitaciones para que partas con todo lo que ya tienes. Tus clientes anteriores siguen reservando como siempre, solo que ahora todo queda ordenado en un solo panel."
   },
   {
-    question: "¿Cómo funciona la cotización?",
+    question: "¿Qué puedo automatizar y quién responde las cotizaciones?",
     answer:
-      "Completa el formulario contándonos sobre tu alojamiento y te enviaremos una propuesta a medida, según la cantidad de habitaciones y las funciones que necesitas. Sin compromiso: ves claramente qué incluye cada plan y qué precio tendría para tu caso."
+      "Tú eliges qué automatizar y hasta dónde. Puedes activar confirmaciones, recordatorios y respuestas a consultas frecuentes vía WhatsApp, y apagarlas cuando quieras. Si prefieres ser tú quien responde las cotizaciones y conversaciones directas, el bot no interviene: el sistema nunca responde algo que tú no hayas configurado."
+  },
+  {
+    question: "¿Cuándo y cómo se paga Agendio?",
+    answer:
+      "El plan es anual, pero solo lo cobramos en temporada alta, cuando tu alojamiento tiene mayor flujo de caja. En la contratación definimos contigo tu ventana de temporada alta (por ejemplo, verano o vacaciones de invierno) y repartimos el valor anual en cuotas que se emiten solo en esos meses. Así el software nunca te pega en los meses bajos y sabes de antemano qué y cuándo se te cobra."
   },
   {
     question: "¿Puedo cambiar de plan más adelante?",
     answer:
-      "Sí. Agendio está pensado para crecer junto a tu negocio: si agregas recintos o necesitas funciones nuevas, ajustamos tu plan al tamaño actual de tu operación. No hay permanencia ni compromisos: lo hablamos en tu cotización."
+      "Sí. Agendio está pensado para crecer junto a tu negocio: si agregas recintos o necesitas funciones nuevas, ajustamos tu plan al tamaño actual de tu operación. No hay permanencia ni compromisos, y todo ajuste se hace considerando siempre tu temporada alta."
   }
 ];
 
