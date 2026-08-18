@@ -10,7 +10,7 @@ export function Pricing() {
       features: [
         "Calendario",
         "Base de datos de clientes",
-        "Hasta 8 habitaciones",
+        "Hasta 5 habitaciones",
         "Reportes básicos",
         "Soporte por email"
       ],
@@ -23,8 +23,8 @@ export function Pricing() {
         "Todo lo del plan Básico",
         "Reportes avanzados",
         "Automatización",
-        "Manejo de limpieza",
-        "Hasta 18 habitaciones"
+        "Manejo de labores",
+        "Hasta 12 habitaciones"
       ],
       highlighted: true
     },
@@ -34,7 +34,7 @@ export function Pricing() {
       features: [
         "Todo lo del plan Pro",
         "Conexión Booking/Airbnb",
-        "Más de 20 habitaciones",
+        "Más de 12 habitaciones · hasta 2 recintos",
         "Soporte prioritario"
       ],
       highlighted: false
@@ -60,7 +60,7 @@ export function Pricing() {
             Planes diseñados para tu crecimiento
           </h2>
           <p className="text-base md:text-lg text-stone-600">
-            Elige el plan que mejor se adapte al tamaño de tu alojamiento. Sin contratos engañosos: cotiza y ajustamos la propuesta a tu operación.
+            Elige el plan que mejor se adapte al tamaño de tu alojamiento. Cotiza y ajustamos la propuesta a tu operación y a tu realidad.
           </p>
         </AnimatedSection>
 
@@ -83,6 +83,16 @@ export function Pricing() {
             <PlanCard plan={plans[2]} />
           </AnimatedSection>
         </div>
+
+        {/* Nota sobre el cobro en temporada alta */}
+        <AnimatedSection delay={600} className="max-w-2xl mx-auto mt-6">
+          <div className="rounded-xs bg-accent-50 border border-accent-200/70 px-5 py-4">
+            <p className="text-sm text-stone-700 leading-relaxed">
+              <span className="font-semibold text-accent-700">¿Por qué se cobra en temporada alta?</span>{" "}
+              Es cuando tu alojamiento tiene mayor flujo de caja, así el costo del software nunca te pega en los meses bajos. El detalle de fechas y formas de pago se acuerda en tu cotización.
+            </p>
+          </div>
+        </AnimatedSection>
 
         {/* Flecha a la siguiente sección */}
         <div className="flex justify-center mt-6">
@@ -192,7 +202,7 @@ function WebPlanCard({ plan }: { plan: PlanItem }) {
         href="#cotizar"
         className="inline-flex items-center justify-center gap-2 shrink-0 bg-primary-800 hover:bg-primary-900 text-white font-bold px-6 py-3 rounded-xs border border-primary-900 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-2"
       >
-        Cotizar este plan
+        Cotizar página web
         <ArrowRight className="w-4 h-4" />
       </Link>
     </div>

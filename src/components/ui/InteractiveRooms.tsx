@@ -157,6 +157,10 @@ export function InteractiveRooms() {
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#D99A2B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
               </div>
               <div className="text-xs font-medium" style={{ color: '#7A4C1D' }}>Ocupada por Familia Pérez</div>
+              <div className="flex items-center gap-1 text-[9px] font-semibold" style={{ color: '#965F1C' }}>
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/></svg>
+                Memo · Confirmar salida 12:00
+              </div>
               <div className="mt-auto pt-2 border-t flex" style={{ borderColor: '#F5D69F' }}>
                 <div className="w-full p-1.5 rounded-xs border text-xs" style={{ borderColor: '#E5DCCB', background: '#FAF6EE', color: '#8A7A63' }}>Ocupada</div>
               </div>

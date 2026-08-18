@@ -11,12 +11,13 @@ export function Showcase() {
     {
       label: "Tu propio Booking",
       title: "Reservas Online 24/7",
-      description: "Cada recinto tiene su propia página pública con las tarifas, fotos y disponibilidad en vivo de sus alojamientos. Tus clientes cotizan y reservan solos, sin llamadas ni mensajes pendientes: tú no pierdes reservas aunque estés durmiendo, ocupado o fuera atendiendo a otros huéspedes. La reserva llega directo a tu panel y se confirma automáticamente.",
+      description: "Cada recinto tiene su propia página pública con las tarifas, fotos y disponibilidad en vivo de sus alojamientos. Tus clientes cotizan y reservan solos, sin llamadas ni mensajes pendientes: tú no pierdes reservas aunque estés durmiendo, ocupado o fuera atendiendo a otros huéspedes. La reserva llega directo a tu panel y se confirma automáticamente, y un bot de WhatsApp responde al instante a quien prefiere escribir.",
       component: <ScaledAnimation><InteractivePublicBooking /></ScaledAnimation>,
       reversed: true,
       benefits: [
         "Ganas más reservas de noche y fines de semana, sin contestar mensajes",
-        "El huésped ve disponibilidad real con la tarifa de hoy, nunca se frustra"
+        "El huésped ve disponibilidad real con la tarifa de hoy, nunca se frustra",
+        "Respondes por WhatsApp aunque no estés disponible: la automatización responde por ti"
       ]
     },
     {
@@ -46,12 +47,12 @@ export function Showcase() {
     {
       label: "equipos",
       title: "Gestión de labores",
-      description: "Mantén a tu equipo de limpieza sincronizado y tus habitaciones siempre listas. Identifica rápidamente qué cabañas necesitan aseo, marca prioridades y actualiza el estado en tiempo real. Un flujo de trabajo fluido que garantiza la mejor experiencia para tus huéspedes.",
+      description: "Centraliza todo tipo de labores, no solo limpieza: mantenimiento, urgencias y trabajos pendientes que registres como memo. Tu equipo ve al instante qué recinto requiere atención, marca prioridades y actualiza el estado en tiempo real, sin llamadas ni papeleo.",
       component: <ScaledAnimation><InteractiveRooms /></ScaledAnimation>,
       reversed: false,
       benefits: [
-        "Tu equipo de aseo sabe al instante qué cabaña limpiar, sin llamadas",
-        "El huésped siempre llega a una cabaña pronta: cero esperas en recepción"
+        "Memos y tareas claras: mantenimiento, urgencias y aseo en un solo panel",
+        "El estado siempre se actualiza al momento: cero esperas para los huéspedes"
       ]
     }
   ];

@@ -204,17 +204,17 @@ export function InteractiveFinances() {
 
         return (
           <>
-            <div className="p-6 flex flex-col gap-6 flex-1 overflow-hidden relative">
+            <div className="p-4 flex flex-col gap-3 flex-1 overflow-hidden relative">
         
         {/* KPI Cards */}
-        <div className="grid grid-cols-4 gap-4 shrink-0">
+        <div className="grid grid-cols-4 gap-3 shrink-0">
           {/* Mejor Semana */}
-          <div className="rounded-xs border bg-white p-3 flex flex-col gap-1 shadow-sm transition-all" style={{ borderColor: '#F5D69F' }}>
+          <div className="rounded-xs border bg-white p-2 flex flex-col gap-0.5 shadow-sm transition-all" style={{ borderColor: '#F5D69F' }}>
             <div className="text-[10px] font-extrabold uppercase tracking-wider flex items-center gap-1.5" style={{ color: '#965F1C' }}>
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M12 15v5s-2 2-2 2c0 0-2-2-2-2v-5"/><path d="M14 15v5s2 2 2 2c0 0 2-2 2-2v-5"/><circle cx="12" cy="9" r="4"/></svg>
               Mejor Semana
             </div>
-            <div className="text-lg font-black mt-1 truncate" style={{ color: '#1C3A28' }}>
+            <div className="text-base font-black truncate" style={{ color: '#1C3A28' }}>
               {formatCLP(currentSemana)}
             </div>
             <div className="text-[10px] font-bold truncate" style={{ color: '#6F766B' }}>
@@ -223,12 +223,12 @@ export function InteractiveFinances() {
           </div>
 
           {/* Mejor Día */}
-          <div className="rounded-xs border bg-white p-3 flex flex-col gap-1 shadow-sm transition-all" style={{ borderColor: '#C9DCC9' }}>
+          <div className="rounded-xs border bg-white p-2 flex flex-col gap-0.5 shadow-sm transition-all" style={{ borderColor: '#C9DCC9' }}>
             <div className="text-[10px] font-extrabold uppercase tracking-wider flex items-center gap-1.5" style={{ color: '#33603F' }}>
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
               Mejor Día
             </div>
-            <div className="text-lg font-black mt-1 truncate" style={{ color: '#1C3A28' }}>
+            <div className="text-base font-black truncate" style={{ color: '#1C3A28' }}>
               {formatCLP(currentDia)}
             </div>
             <div className="text-[10px] font-bold truncate" style={{ color: '#6F766B' }}>
@@ -237,12 +237,12 @@ export function InteractiveFinances() {
           </div>
 
           {/* Día Más Débil */}
-          <div className="rounded-xs border bg-white p-3 flex flex-col gap-1 shadow-sm transition-all" style={{ borderColor: '#F2C4B8' }}>
+          <div className="rounded-xs border bg-white p-2 flex flex-col gap-0.5 shadow-sm transition-all" style={{ borderColor: '#F2C4B8' }}>
             <div className="text-[10px] font-extrabold uppercase tracking-wider flex items-center gap-1.5" style={{ color: '#C2604D' }}>
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"></polyline><polyline points="16 17 22 17 22 11"></polyline></svg>
               Día Más Débil
             </div>
-            <div className="text-lg font-black mt-1 truncate" style={{ color: '#1C3A28' }}>
+            <div className="text-base font-black truncate" style={{ color: '#1C3A28' }}>
               {formatCLP(currentDebil)}
             </div>
             <div className="text-[10px] font-bold truncate" style={{ color: '#6F766B' }}>
@@ -251,12 +251,12 @@ export function InteractiveFinances() {
           </div>
 
           {/* Ocupación / RevPAR */}
-          <div className="rounded-xs border bg-white p-3 flex flex-col gap-1 shadow-sm transition-all" style={{ borderColor: '#A2C2A4' }}>
+          <div className="rounded-xs border bg-white p-2 flex flex-col gap-0.5 shadow-sm transition-all" style={{ borderColor: '#A2C2A4' }}>
             <div className="text-[10px] font-extrabold uppercase tracking-wider flex items-center gap-1.5" style={{ color: '#4C7A56' }}>
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
               Ocupación / RevPAR
             </div>
-            <div className="text-lg font-black mt-1 truncate" style={{ color: '#1C3A28' }}>
+            <div className="text-base font-black truncate" style={{ color: '#1C3A28' }}>
               {Math.floor(currentOcupacion)}%
             </div>
             <div className="text-[10px] font-bold truncate" style={{ color: '#6F766B' }}>
@@ -266,13 +266,13 @@ export function InteractiveFinances() {
         </div>
 
         {/* Charts Container */}
-        <div className="flex-1 flex flex-row gap-4 shrink-0 min-h-[220px]">
+        <div className="flex-1 flex flex-row gap-4 min-h-[150px] overflow-hidden">
           
           {/* Main Area Chart (Evolución de Ingresos) */}
           <div className="rounded-xs border bg-white flex-[2] p-4 flex flex-col shadow-sm relative overflow-hidden" style={{ borderColor: '#E4EDE4' }}>
             <div className="text-xs font-bold mb-4" style={{ color: '#1C3A28' }}>Evolución de Ingresos (Llegadas)</div>
             
-            <div className="flex-1 relative mt-2 mb-6 ml-8">
+            <div className="flex-1 relative mt-1 mb-2 ml-8">
               
               {/* Y-axis grid lines */}
               <div className="absolute inset-0 flex flex-col justify-between">
@@ -320,7 +320,7 @@ export function InteractiveFinances() {
           <div className="rounded-xs border bg-white flex-1 p-4 flex flex-col items-center justify-between shadow-sm" style={{ borderColor: '#E4EDE4' }}>
             <div className="text-xs font-bold w-full text-left" style={{ color: '#1C3A28' }}>Por Tipo de Habitación</div>
             
-            <div className="relative w-32 h-32 my-4">
+            <div className="relative w-24 h-24 my-1">
               <svg viewBox="0 0 100 100" className="w-full h-full transform -rotate-90">
                 <circle cx="50" cy="50" r="40" fill="transparent" stroke="#C9DCC9" strokeWidth="16" />
                 <circle 
@@ -349,7 +349,7 @@ export function InteractiveFinances() {
           <div className="rounded-xs border bg-white flex-1 p-4 flex flex-col items-center justify-between shadow-sm" style={{ borderColor: '#E4EDE4' }}>
             <div className="text-xs font-bold w-full text-left" style={{ color: '#1C3A28' }}>Por Forma de Pago</div>
             
-            <div className="relative w-32 h-32 my-4">
+            <div className="relative w-24 h-24 my-1">
               <svg viewBox="0 0 100 100" className="w-full h-full transform -rotate-90">
                 <circle cx="50" cy="50" r="40" fill="transparent" stroke="#F5D69F" strokeWidth="16" />
                 <circle 

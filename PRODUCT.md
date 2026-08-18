@@ -39,7 +39,7 @@ Plataforma **todo-en-uno** para alojamientos turísticos que combina:
 - **Automatización y mensajería WhatsApp:** confirmaciones, recordatorios y bots para consultas frecuentes.
 - **Multipropiedad y conexiones:** sincronización con Booking y Airbnb, múltiples alojamientos desde una cuenta maestra.
 - **Gestión de limpieza:** estados de habitación en tiempo real y notificaciones al equipo de aseo.
-- **Planes:** Básico (hasta 8 habitaciones, calendario, clientes, reportes básicos, soporte email), Pro (hasta 18, reportes avanzados, automatización, limpieza), Enterprise (más de 20, conexión Booking/Airbnb, soporte prioritario) y Página Web (servicio de diseño de sitio web a medida).
+- **Planes:** Básico (hasta 5 habitaciones, calendario, clientes, reportes básicos, soporte email), Pro (hasta 12, reportes avanzados, automatización, labores), Enterprise (más de 12 hasta 2 recintos, conexión Booking/Airbnb, soporte prioritario) y Página Web (servicio de diseño de sitio web a medida).
 - **Contacto/leads:** formulario de cotización que envía a `contacto@agendio.cl` vía Resend.
 - **Dominios:** sitio público `agendio.cl`; app `app.agendio.cl` (login).
 - **Stack técnico del landing:** Next.js 16, React 19, Tailwind CSS 4, Resend, lucide-react.

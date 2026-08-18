@@ -28,12 +28,12 @@ const FAQS = [
   {
     question: "¿Cómo funciona la cotización?",
     answer:
-      "Completa el formulario contándonos sobre tu alojamiento y te enviaremos una propuesta a medida, según la cantidad de habitaciones y las funciones que necesitas. Sin compromiso y sin letra chica: ves claramente qué incluye cada plan."
+      "Completa el formulario contándonos sobre tu alojamiento y te enviaremos una propuesta a medida, según la cantidad de habitaciones y las funciones que necesitas. Sin compromiso: ves claramente qué incluye cada plan y qué precio tendría para tu caso."
   },
   {
-    question: "¿Hay contratos o permanencia forzada?",
+    question: "¿Puedo cambiar de plan más adelante?",
     answer:
-      "No. La idea es que Agendio te sirva a ti, no lo contrario. Puedes elegir el plan que se ajuste al tamaño de tu operación y ajustarlo cuando tu negocio crezca. El detalle de precios y facturación se acuerda en la cotización."
+      "Sí. Agendio está pensado para crecer junto a tu negocio: si agregas recintos o necesitas funciones nuevas, ajustamos tu plan al tamaño actual de tu operación. No hay permanencia ni compromisos: lo hablamos en tu cotización."
   }
 ];
 

@@ -33,9 +33,9 @@ export function Features() {
     },
     {
       title: "Automatización y Mensajería",
-      description: "Conecta y notifica a tus huéspedes vía WhatsApp. Configura bots automatizados para enviar confirmaciones, recordatorios y responder consultas frecuentes.",
+      description: "Conecta y notifica a tus huéspedes vía WhatsApp. Configura bots automatizados para enviar confirmaciones, recordatorios y responder consultas frecuentes. Aunque no estés disponible, nadie se queda sin respuesta.",
       icon: <MessageSquare className="w-6 h-6 text-primary-700" />,
-      chips: [],
+      chips: ["Bot WhatsApp 24/7", "Confirmaciones", "Recordatorios"],
       span: ""
     },
     {
