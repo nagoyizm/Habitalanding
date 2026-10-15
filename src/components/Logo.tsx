@@ -11,11 +11,11 @@ export function Logo({ dark = false }: LogoProps) {
     <Link
       href="/"
       className="flex items-center gap-2.5 hover:opacity-90 transition-opacity w-fit"
-      aria-label="Habita — inicio"
+      aria-label="Agendio — inicio"
     >
       <Image
         src={habitaLogo}
-        alt="Habita"
+        alt="Agendio"
         width={40}
         height={40}
         className="shrink-0"

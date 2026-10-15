@@ -6,6 +6,8 @@ export function Pricing() {
   const plans = [
     {
       name: "Básico",
+      price: "Desde $20.000",
+      period: "al mes",
       description: "Ideal para alojamientos que recién comienzan.",
       features: [
         "Calendario",
@@ -114,6 +116,8 @@ export function Pricing() {
 
 interface PlanItem {
   name: string;
+  price?: string;
+  period?: string;
   description: string;
   features: string[];
   highlighted?: boolean;
@@ -141,6 +145,18 @@ function PlanCard({ plan }: { plan: PlanItem }) {
         <p className="text-stone-600 leading-snug text-sm h-8">
           {plan.description}
         </p>
+        {plan.price && (
+          <div className="mt-3 flex items-baseline gap-1">
+            <span className="font-heading font-bold text-xl text-primary-950">
+              {plan.price}
+            </span>
+            {plan.period && (
+              <span className="text-sm font-normal text-stone-600">
+                {plan.period}
+              </span>
+            )}
+          </div>
+        )}
       </div>
       
       <ul className="flex-1 space-y-2.5 mb-4 mt-3">

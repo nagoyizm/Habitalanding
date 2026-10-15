@@ -10,6 +10,7 @@ import { FinalCTA } from "@/components/FinalCTA";
 import { WorkflowAnimation } from "@/components/WorkflowAnimation";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Footer } from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
         <QuoteForm />
       </main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }
